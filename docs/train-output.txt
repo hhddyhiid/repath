@@ -1,0 +1,15 @@
+$ python3 -m app.train
+{
+  "samples_seen": 566,
+  "classes": 15,
+  "holdout": {
+    "samples": 71,
+    "accuracy": 0.9859,
+    "weak_labels": {
+      "battery": {
+        "correct": 5,
+        "total": 6
+      }
+    }
+  }
+}

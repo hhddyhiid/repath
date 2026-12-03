@@ -1,0 +1,305 @@
+$ python3 -m unittest discover -s tests -t . -v
+test_analyze_returns_a_decision (tests.test_api.AnalyzeEndpointTests.test_analyze_returns_a_decision) ... ok
+test_analyze_uses_profile (tests.test_api.AnalyzeEndpointTests.test_analyze_uses_profile) ... ok
+test_bad_profile_is_a_400 (tests.test_api.AnalyzeEndpointTests.test_bad_profile_is_a_400) ... ok
+test_batch_endpoint (tests.test_api.AnalyzeEndpointTests.test_batch_endpoint) ... ok
+test_invalid_json_is_a_400 (tests.test_api.AnalyzeEndpointTests.test_invalid_json_is_a_400) ... ok
+test_korean_input_is_routed (tests.test_api.AnalyzeEndpointTests.test_korean_input_is_routed) ... ok
+test_missing_item_is_a_400 (tests.test_api.AnalyzeEndpointTests.test_missing_item_is_a_400) ... ok
+test_oversized_body_is_rejected (tests.test_api.AnalyzeEndpointTests.test_oversized_body_is_rejected) ... ok
+test_security_headers_are_sent (tests.test_api.AnalyzeEndpointTests.test_security_headers_are_sent) ... ok
+test_stats_accumulate_and_reset (tests.test_api.AnalyzeEndpointTests.test_stats_accumulate_and_reset) ... ok
+test_unknown_endpoint_is_a_404 (tests.test_api.AnalyzeEndpointTests.test_unknown_endpoint_is_a_404) ... ok
+test_catalog_endpoint (tests.test_api.HealthTests.test_catalog_endpoint) ... ok
+test_demo_items_endpoint (tests.test_api.HealthTests.test_demo_items_endpoint) ... ok
+test_health_endpoint (tests.test_api.HealthTests.test_health_endpoint) ... ok
+test_index_page_is_served (tests.test_api.HealthTests.test_index_page_is_served) ... ok
+test_korean_language_pack_is_served (tests.test_api.HealthTests.test_korean_language_pack_is_served) ... ok
+test_the_page_switches_language_without_inline_script (tests.test_api.HealthTests.test_the_page_switches_language_without_inline_script) ... ok
+test_traversal_is_blocked (tests.test_api.HealthTests.test_traversal_is_blocked) ... ok
+test_unknown_api_returns_404 (tests.test_api.HealthTests.test_unknown_api_returns_404) ... ok
+test_first_hop_is_used (tests.test_api.ProxyClientKeyTests.test_first_hop_is_used) ... ok
+test_forged_garbage_falls_back_to_the_peer (tests.test_api.ProxyClientKeyTests.test_forged_garbage_falls_back_to_the_peer) ... ok
+test_forwarded_for_wins_behind_a_proxy (tests.test_api.ProxyClientKeyTests.test_forwarded_for_wins_behind_a_proxy) ... ok
+test_header_is_ignored_when_the_proxy_is_untrusted (tests.test_api.ProxyClientKeyTests.test_header_is_ignored_when_the_proxy_is_untrusted) ... ok
+test_ipv6_is_accepted (tests.test_api.ProxyClientKeyTests.test_ipv6_is_accepted) ... ok
+test_socket_peer_is_used_without_a_header (tests.test_api.ProxyClientKeyTests.test_socket_peer_is_used_without_a_header) ... ok
+test_separate_visitors_get_separate_buckets (tests.test_api.ProxyRateLimitTests.test_separate_visitors_get_separate_buckets) ... ok
+test_limiter_blocks_after_limit (tests.test_api.RateLimiterTests.test_limiter_blocks_after_limit) ... ok
+test_limiter_is_per_client (tests.test_api.RateLimiterTests.test_limiter_is_per_client) ... ok
+test_round_trip_preserves_predictions (tests.test_classifier.PersistenceTests.test_round_trip_preserves_predictions) ... ok
+test_train_from_disk_writes_a_model_file (tests.test_classifier.PersistenceTests.test_train_from_disk_writes_a_model_file) ... ok
+test_untrained_model_refuses_to_predict (tests.test_classifier.PersistenceTests.test_untrained_model_refuses_to_predict) ... ok
+test_alternatives_are_ranked (tests.test_classifier.PredictionTests.test_alternatives_are_ranked) ... ok
+test_clear_items_are_confident (tests.test_classifier.PredictionTests.test_clear_items_are_confident) ... ok
+test_gibberish_is_not_confident (tests.test_classifier.PredictionTests.test_gibberish_is_not_confident) ... ok
+test_phrase_lexicon_steers_a_compound_item (tests.test_classifier.PredictionTests.test_phrase_lexicon_steers_a_compound_item) ... ok
+test_probabilities_sum_to_one (tests.test_classifier.PredictionTests.test_probabilities_sum_to_one) ... ok
+test_every_class_has_evidence (tests.test_classifier.TrainingTests.test_every_class_has_evidence) ... ok
+test_holdout_accuracy_is_high (tests.test_classifier.TrainingTests.test_holdout_accuracy_is_high) ... ok
+test_model_predicts_every_class_somewhere_in_holdout (tests.test_classifier.TrainingTests.test_model_predicts_every_class_somewhere_in_holdout) ... ok
+test_training_sees_every_class (tests.test_classifier.TrainingTests.test_training_sees_every_class) ... ok
+test_evaluate_fails_when_a_floor_is_raised (tests.test_evaluators.EvaluateScriptTests.test_evaluate_fails_when_a_floor_is_raised) ... ok
+test_evaluate_fails_when_abstention_collapses (tests.test_evaluators.EvaluateScriptTests.test_evaluate_fails_when_abstention_collapses) ... ok
+test_evaluate_passes_at_the_current_quality (tests.test_evaluators.EvaluateScriptTests.test_evaluate_passes_at_the_current_quality) ... ok
+test_seoul_evaluation_fails_on_a_confident_wrong_answer (tests.test_evaluators.SeoulEvaluateScriptTests.test_seoul_evaluation_fails_on_a_confident_wrong_answer) ... ok
+test_seoul_evaluation_fails_when_the_fresh_floor_is_raised (tests.test_evaluators.SeoulEvaluateScriptTests.test_seoul_evaluation_fails_when_the_fresh_floor_is_raised) ... ok
+test_seoul_evaluation_passes_at_the_current_quality (tests.test_evaluators.SeoulEvaluateScriptTests.test_seoul_evaluation_passes_at_the_current_quality) ... ok
+test_default_mass_is_used_when_none_given (tests.test_impact.ImpactTests.test_default_mass_is_used_when_none_given) ... ok
+test_diverted_mass_counts_for_recycling (tests.test_impact.ImpactTests.test_diverted_mass_counts_for_recycling) ... ok
+test_general_waste_is_not_diversion (tests.test_impact.ImpactTests.test_general_waste_is_not_diversion) ... ok
+test_mass_must_be_positive (tests.test_impact.ImpactTests.test_mass_must_be_positive) ... ok
+test_reuse_gets_a_bonus (tests.test_impact.ImpactTests.test_reuse_gets_a_bonus) ... ok
+test_unknown_category_falls_back_gracefully (tests.test_impact.ImpactTests.test_unknown_category_falls_back_gracefully) ... ok
+test_add_and_count (tests.test_impact.StoreTests.test_add_and_count) ... ok
+test_by_category_groups (tests.test_impact.StoreTests.test_by_category_groups) ... ok
+test_persists_to_file (tests.test_impact.StoreTests.test_persists_to_file) ... ok
+test_recent_is_newest_first (tests.test_impact.StoreTests.test_recent_is_newest_first) ... ok
+test_reset_clears_everything (tests.test_impact.StoreTests.test_reset_clears_everything) ... ok
+test_stats_aggregate_correctly (tests.test_impact.StoreTests.test_stats_aggregate_correctly) ... ok
+test_battery_never_goes_in_a_curbside_bin (tests.test_rules.BaseRouteTests.test_battery_never_goes_in_a_curbside_bin) ... ok
+test_composite_goes_to_general_waste (tests.test_rules.BaseRouteTests.test_composite_goes_to_general_waste) ... ok
+test_food_scraps_composted (tests.test_rules.BaseRouteTests.test_food_scraps_composted) ... ok
+test_metal_is_recycled (tests.test_rules.BaseRouteTests.test_metal_is_recycled) ... ok
+test_every_clarifier_option_maps_to_a_real_category (tests.test_rules.ClarifierTests.test_every_clarifier_option_maps_to_a_real_category) ... ok
+test_known_ambiguity_returns_question (tests.test_rules.ClarifierTests.test_known_ambiguity_returns_question) ... ok
+test_unambiguous_item_has_no_question (tests.test_rules.ClarifierTests.test_unambiguous_item_has_no_question) ... ok
+test_broken_appliance_is_booked (tests.test_rules.ConditionRuleTests.test_broken_appliance_is_booked) ... ok
+test_broken_glass_is_wrapped_not_banked (tests.test_rules.ConditionRuleTests.test_broken_glass_is_wrapped_not_banked) ... ok
+test_dirty_plastic_is_not_recycled (tests.test_rules.ConditionRuleTests.test_dirty_plastic_is_not_recycled) ... ok
+test_good_textile_is_donated (tests.test_rules.ConditionRuleTests.test_good_textile_is_donated) ... ok
+test_working_appliance_is_donated (tests.test_rules.ConditionRuleTests.test_working_appliance_is_donated) ... ok
+test_worn_textile_goes_to_the_bank (tests.test_rules.ConditionRuleTests.test_worn_textile_goes_to_the_bank) ... ok
+test_a_battery_inside_changes_the_route (tests.test_rules.ConflictGuardTests.test_a_battery_inside_changes_the_route) ... ok
+test_bones_never_compost (tests.test_rules.ConflictGuardTests.test_bones_never_compost) ... ok
+test_every_guard_cites_a_source_and_a_route (tests.test_rules.ConflictGuardTests.test_every_guard_cites_a_source_and_a_route) ... ok
+test_food_waste_still_composts (tests.test_rules.ConflictGuardTests.test_food_waste_still_composts)
+A guard must not swallow the food scraps that really are food scraps. ... ok
+test_guard_ids_are_unique_and_do_not_shadow_a_rule (tests.test_rules.ConflictGuardTests.test_guard_ids_are_unique_and_do_not_shadow_a_rule) ... ok
+test_guards_fire_before_text_rules (tests.test_rules.ConflictGuardTests.test_guards_fire_before_text_rules) ... ok
+test_onion_and_citrus_peel_are_not_food_waste (tests.test_rules.ConflictGuardTests.test_onion_and_citrus_peel_are_not_food_waste) ... ok
+test_other_cities_keep_their_own_answer (tests.test_rules.ConflictGuardTests.test_other_cities_keep_their_own_answer)
+The residual stream must not flatten Hong Kong or the EU into 'landfill'. ... ok
+test_plastic_confusions_go_to_the_volume_rate_bag (tests.test_rules.ConflictGuardTests.test_plastic_confusions_go_to_the_volume_rate_bag) ... ok
+test_shells_never_compost (tests.test_rules.ConflictGuardTests.test_shells_never_compost) ... ok
+test_word_guards_ignore_lookalikes (tests.test_rules.ConflictGuardTests.test_word_guards_ignore_lookalikes)
+'cd' must not fire inside 'cd player', and '랩' must not fire inside '랩탑'. ... ok
+test_all_profiles_have_every_category (tests.test_rules.ProfileTests.test_all_profiles_have_every_category) ... ok
+test_profile_ids_and_names (tests.test_rules.ProfileTests.test_profile_ids_and_names) ... ok
+test_unknown_profile_raises (tests.test_rules.ProfileTests.test_unknown_profile_raises) ... ok
+test_every_route_referenced_has_a_definition (tests.test_rules.SafetyNetTests.test_every_route_referenced_has_a_definition) ... ok
+test_trace_explains_the_decision (tests.test_rules.SafetyNetTests.test_trace_explains_the_decision) ... ok
+test_unknown_category_returns_check_locally (tests.test_rules.SafetyNetTests.test_unknown_category_returns_check_locally) ... ok
+test_clean_pizza_box_is_paper (tests.test_rules.TextRuleTests.test_clean_pizza_box_is_paper) ... ok
+test_clean_pizza_box_is_paper_in_every_profile (tests.test_rules.TextRuleTests.test_clean_pizza_box_is_paper_in_every_profile)
+The 'pizza' substring used to drag a clean box into the greasy rule everywhere. ... ok
+test_clean_styrofoam_is_recycled_and_dirty_is_not (tests.test_rules.TextRuleTests.test_clean_styrofoam_is_recycled_and_dirty_is_not) ... ok
+test_cling_film_is_not_soft_plastic_in_seoul (tests.test_rules.TextRuleTests.test_cling_film_is_not_soft_plastic_in_seoul) ... ok
+test_every_text_and_condition_rule_cites_a_source (tests.test_rules.TextRuleTests.test_every_text_and_condition_rule_cites_a_source) ... ok
+test_food_soaked_pizza_box_is_general_waste (tests.test_rules.TextRuleTests.test_food_soaked_pizza_box_is_general_waste) ... ok
+test_greasy_pizza_box_differs_by_profile (tests.test_rules.TextRuleTests.test_greasy_pizza_box_differs_by_profile) ... ok
+test_greasy_pizza_box_is_general_waste_in_seoul (tests.test_rules.TextRuleTests.test_greasy_pizza_box_is_general_waste_in_seoul)
+The flagship example: oiled board is 종량제, not food waste and not paper. ... ok
+test_korean_greasy_pizza_box (tests.test_rules.TextRuleTests.test_korean_greasy_pizza_box) ... ok
+test_leftover_pizza_is_food_not_board (tests.test_rules.TextRuleTests.test_leftover_pizza_is_food_not_board)
+A bare 'pizza' is the food; the box is the thing with a stream question. ... ok
+test_medicine_is_hazardous (tests.test_rules.TextRuleTests.test_medicine_is_hazardous) ... ok
+test_milk_carton_has_its_own_bank (tests.test_rules.TextRuleTests.test_milk_carton_has_its_own_bank) ... ok
+test_mirror_is_not_bottle_glass (tests.test_rules.TextRuleTests.test_mirror_is_not_bottle_glass) ... ok
+test_route_labels_are_localised_for_seoul (tests.test_rules.TextRuleTests.test_route_labels_are_localised_for_seoul) ... ok
+test_rule_ids_are_unique_within_a_profile (tests.test_rules.TextRuleTests.test_rule_ids_are_unique_within_a_profile) ... ok
+test_soju_bottle_uses_the_deposit_route (tests.test_rules.TextRuleTests.test_soju_bottle_uses_the_deposit_route) ... ok
+test_text_rule_wins_over_condition_rule (tests.test_rules.TextRuleTests.test_text_rule_wins_over_condition_rule) ... ok
+test_thermal_receipt_is_not_paper_recycling (tests.test_rules.TextRuleTests.test_thermal_receipt_is_not_paper_recycling) ... ok
+test_english_items (tests.test_seoul_baseline.SeoulBaselineTests.test_english_items) ... ok
+test_korean_items (tests.test_seoul_baseline.SeoulBaselineTests.test_korean_items) ... ok
+test_the_question_set_is_intact (tests.test_seoul_baseline.SeoulBaselineTests.test_the_question_set_is_intact) ... ok
+test_english_answers (tests.test_seoul_fresh.SeoulFreshTests.test_english_answers) ... ok
+test_korean_answers (tests.test_seoul_fresh.SeoulFreshTests.test_korean_answers) ... ok
+test_no_confidently_wrong_answer_in_either_language (tests.test_seoul_fresh.SeoulFreshTests.test_no_confidently_wrong_answer_in_either_language) ... ok
+test_the_criteria_the_review_called_out (tests.test_seoul_fresh.SeoulFreshTests.test_the_criteria_the_review_called_out)
+The four answers round 2 named as the expensive ones must be right now. ... ok
+test_the_question_set_is_intact (tests.test_seoul_fresh.SeoulFreshTests.test_the_question_set_is_intact) ... ok
+test_the_question_set_is_not_in_the_training_corpus (tests.test_seoul_fresh.SeoulFreshTests.test_the_question_set_is_not_in_the_training_corpus) ... ok
+test_alternatives_are_offered (tests.test_service.AnalyzeTests.test_alternatives_are_offered) ... ok
+test_ambiguous_item_asks_a_clarifying_question (tests.test_service.AnalyzeTests.test_ambiguous_item_asks_a_clarifying_question) ... ok
+test_bad_condition_is_rejected (tests.test_service.AnalyzeTests.test_bad_condition_is_rejected) ... ok
+test_battery_routes_to_hazardous_dropoff (tests.test_service.AnalyzeTests.test_battery_routes_to_hazardous_dropoff) ... ok
+test_bread_bag_is_soft_plastic_not_food_waste (tests.test_service.AnalyzeTests.test_bread_bag_is_soft_plastic_not_food_waste) ... ok
+test_clean_pizza_box_is_paper (tests.test_service.AnalyzeTests.test_clean_pizza_box_is_paper) ... ok
+test_clear_item_has_no_question (tests.test_service.AnalyzeTests.test_clear_item_has_no_question) ... ok
+test_condition_defaults_to_unknown_not_good (tests.test_service.AnalyzeTests.test_condition_defaults_to_unknown_not_good) ... ok
+test_condition_is_inferred_from_text (tests.test_service.AnalyzeTests.test_condition_is_inferred_from_text) ... ok
+test_empty_item_is_rejected (tests.test_service.AnalyzeTests.test_empty_item_is_rejected) ... ok
+test_explicit_condition_is_respected (tests.test_service.AnalyzeTests.test_explicit_condition_is_respected) ... ok
+test_korean_items_are_understood (tests.test_service.AnalyzeTests.test_korean_items_are_understood) ... ok
+test_long_item_is_rejected (tests.test_service.AnalyzeTests.test_long_item_is_rejected) ... ok
+test_mass_is_clamped (tests.test_service.AnalyzeTests.test_mass_is_clamped) ... ok
+test_mass_override_flows_into_impact (tests.test_service.AnalyzeTests.test_mass_override_flows_into_impact) ... ok
+test_profile_changes_the_answer (tests.test_service.AnalyzeTests.test_profile_changes_the_answer) ... ok
+test_reasoning_trace_is_present (tests.test_service.AnalyzeTests.test_reasoning_trace_is_present) ... ok
+test_response_has_the_documented_shape (tests.test_service.AnalyzeTests.test_response_has_the_documented_shape) ... ok
+test_same_box_different_stream_across_profiles (tests.test_service.AnalyzeTests.test_same_box_different_stream_across_profiles)
+Seoul and the EU put a greasy box in different streams: rules are data. ... ok
+test_unknown_item_abstains (tests.test_service.AnalyzeTests.test_unknown_item_abstains) ... ok
+test_vague_material_description_abstains (tests.test_service.AnalyzeTests.test_vague_material_description_abstains)
+'some plastic junk' has a material but no object: do not bin it confidently. ... ok
+test_working_old_phone_is_donated (tests.test_service.AnalyzeTests.test_working_old_phone_is_donated)
+'old' used to win over 'working' and the item never got a reuse route. ... ok
+test_batch_handles_bullets_and_blank_lines (tests.test_service.BatchTests.test_batch_handles_bullets_and_blank_lines) ... ok
+test_batch_is_capped (tests.test_service.BatchTests.test_batch_is_capped) ... ok
+test_batch_rejects_empty_input (tests.test_service.BatchTests.test_batch_rejects_empty_input) ... ok
+test_catalog_describes_the_system (tests.test_service.StatsTests.test_catalog_describes_the_system) ... ok
+test_reset_clears_the_counter (tests.test_service.StatsTests.test_reset_clears_the_counter) ... ok
+test_stats_track_decisions (tests.test_service.StatsTests.test_stats_track_decisions) ... ok
+test_empty_text_has_no_features (tests.test_text.FeatureTests.test_empty_text_has_no_features) ... ok
+test_features_are_deterministic (tests.test_text.FeatureTests.test_features_are_deterministic) ... ok
+test_features_include_words_and_characters (tests.test_text.FeatureTests.test_features_include_words_and_characters) ... ok
+test_collapses_whitespace (tests.test_text.NormalizeTests.test_collapses_whitespace) ... ok
+test_lowercases_and_strips_accents (tests.test_text.NormalizeTests.test_lowercases_and_strips_accents) ... ok
+test_rejects_non_string (tests.test_text.NormalizeTests.test_rejects_non_string) ... ok
+test_removes_punctuation_but_keeps_words (tests.test_text.NormalizeTests.test_removes_punctuation_but_keeps_words) ... ok
+test_bigrams_join_neighbours (tests.test_text.TokenTests.test_bigrams_join_neighbours) ... ok
+test_char_ngrams_are_padded (tests.test_text.TokenTests.test_char_ngrams_are_padded) ... ok
+test_short_word_still_produces_a_gram (tests.test_text.TokenTests.test_short_word_still_produces_a_gram) ... ok
+test_tokens_split_on_whitespace (tests.test_text.TokenTests.test_tokens_split_on_whitespace) ... ok
+test_both_languages_define_the_same_keys (tests.test_web_i18n.InterfaceStringsTests.test_both_languages_define_the_same_keys) ... ok
+test_every_html_element_carries_a_language_and_the_switcher (tests.test_web_i18n.InterfaceStringsTests.test_every_html_element_carries_a_language_and_the_switcher) ... ok
+test_every_stream_has_a_korean_name (tests.test_web_i18n.InterfaceStringsTests.test_every_stream_has_a_korean_name) ... ok
+test_every_t_call_in_the_client_resolves (tests.test_web_i18n.InterfaceStringsTests.test_every_t_call_in_the_client_resolves) ... ok
+test_korean_text_is_actually_korean (tests.test_web_i18n.InterfaceStringsTests.test_korean_text_is_actually_korean) ... ok
+test_the_page_has_a_translation_for_every_marked_element (tests.test_web_i18n.InterfaceStringsTests.test_the_page_has_a_translation_for_every_marked_element) ... ok
+test_the_service_worker_ships_the_language_pack (tests.test_web_i18n.InterfaceStringsTests.test_the_service_worker_ships_the_language_pack) ... ok
+
+----------------------------------------------------------------------
+Ran 161 tests in 2.046s
+
+OK
+
+$ python3 -m coverage run --source=app -m unittest discover -s tests -t .
+Ran 161 tests in 2.452s
+
+OK
+
+$ python3 -m coverage report
+Name                Stmts   Miss  Cover
+---------------------------------------
+app/__init__.py         1      0   100%
+app/__main__.py         3      3     0%
+app/classifier.py     137      5    96%
+app/impact.py          29      0   100%
+app/rules.py          108      4    96%
+app/server.py         164     17    90%
+app/service.py        155      7    95%
+app/store.py           47      0   100%
+app/text.py            34      1    97%
+app/train.py           15     15     0%
+---------------------------------------
+TOTAL                 693     52    92%
+
+$ python3 scripts/evaluate.py
+{
+  "holdout": {
+    "samples": 71,
+    "correct": 70,
+    "accuracy": 0.9859
+  },
+  "vague_input": {
+    "samples": 15,
+    "abstained": 15,
+    "answered": 0,
+    "abstention_rate": 1.0
+  },
+  "descriptive_input": {
+    "samples": 11,
+    "answered": 10,
+    "abstained": 1,
+    "answered_wrong": 0,
+    "correct": 10,
+    "accuracy_when_answered": 1.0,
+    "accuracy_over_all_samples": 0.909,
+    "misses": [
+      {
+        "text": "cracked phone screen protector",
+        "expected": "plastic_film",
+        "got": "abstained"
+      }
+    ]
+  },
+  "per_class": {
+    "battery": {
+      "correct": 5,
+      "total": 6
+    },
+    "bulky": {
+      "correct": 5,
+      "total": 5
+    },
+    "cardboard": {
+      "correct": 3,
+      "total": 3
+    },
+    "composite": {
+      "correct": 7,
+      "total": 7
+    },
+    "e_waste": {
+      "correct": 7,
+      "total": 7
+    },
+    "food_scraps": {
+      "correct": 4,
+      "total": 4
+    },
+    "glass": {
+      "correct": 5,
+      "total": 5
+    },
+    "hazardous": {
+      "correct": 5,
+      "total": 5
+    },
+    "metal": {
+      "correct": 4,
+      "total": 4
+    },
+    "paper": {
+      "correct": 5,
+      "total": 5
+    },
+    "plastic_film": {
+      "correct": 3,
+      "total": 3
+    },
+    "plastic_rigid": {
+      "correct": 5,
+      "total": 5
+    },
+    "residual": {
+      "correct": 2,
+      "total": 2
+    },
+    "textile": {
+      "correct": 7,
+      "total": 7
+    },
+    "yard_waste": {
+      "correct": 3,
+      "total": 3
+    }
+  }
+}
+
+PASS: holdout, abstention and descriptive floors met
+
+$ python3 scripts/evaluate_seoul.py
+baseline  data/seoul_baseline.jsonl  (25 items)
+  EN  correct 25/25  wrong 0  abstained 0  floor 25
+  KO  correct 25/25  wrong 0  abstained 0  floor 25
+fresh     data/seoul_fresh.jsonl  (25 items)
+  EN  correct 25/25  wrong 0  abstained 0  floor 20
+  KO  correct 25/25  wrong 0  abstained 0  floor 15
+
+{"baseline": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}, "fresh": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}}
+
+PASS: every Seoul floor met, no confident wrong answers

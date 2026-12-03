@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Repath — the second route for everything you throw away</title>
+  <meta name="description" content="Repath routes a household item to the right waste stream for your city, explains why, and counts the landfill and CO2e you avoid." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/icon.svg" alt="" width="34" height="34" />
+      <div>
+        <strong>Repath</strong>
+        <span class="tagline" data-i18n="tagline">every item gets a second route</span>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <label class="field inline">
+        <span data-i18n="cityProfile">City profile</span>
+        <select id="profile" data-i18n-aria="cityProfile" aria-label="City profile"></select>
+      </label>
+      <button id="language" class="ghost small" type="button" lang="ko" aria-label="Switch language">한국어</button>
+      <span class="demo-badge" data-i18n="demoBadge" data-i18n-aria="demoTitle" title="Scan history is demo data and resets from the button below">demo data</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 data-i18n="heroTitle">Where should this go?</h1>
+      <p class="lede" data-i18n="heroLede">
+        Type what you're holding. Repath reads the material, checks the rules for your city,
+        and tells you the one route that keeps it out of landfill — with the reason.
+      </p>
+
+      <form id="analyze-form" class="search" autocomplete="off">
+        <label class="sr-only" for="item" data-i18n="itemLabel">Item description</label>
+        <input id="item" name="item" type="text" maxlength="200" data-i18n-placeholder="placeholder" placeholder="e.g. greasy pizza box" required />
+        <button type="submit" class="primary" data-i18n="routeButton">Route it</button>
+      </form>
+
+      <div class="chips" id="examples" aria-label="Example items"></div>
+
+      <details class="advanced">
+        <summary data-i18n="moreDetail">More detail (optional)</summary>
+        <div class="advanced-grid">
+          <label class="field">
+            <span data-i18n="conditionLabel">Condition</span>
+            <select id="condition">
+              <option value="" data-i18n="conditionAuto">Let Repath decide</option>
+              <option value="good" data-i18n="conditionGood">Working / like new</option>
+              <option value="worn" data-i18n="conditionWorn">Worn or stained</option>
+              <option value="dirty" data-i18n="conditionDirty">Dirty or greasy</option>
+              <option value="broken" data-i18n="conditionBroken">Broken</option>
+            </select>
+          </label>
+          <label class="field">
+            <span data-i18n="massLabel">Weight in kg</span>
+            <input id="mass" type="number" min="0.001" max="500" step="0.001" data-i18n-placeholder="massPlaceholder" placeholder="estimate" />
+          </label>
+        </div>
+      </details>
+    </section>
+
+    <section id="result" class="result" aria-live="polite" hidden></section>
+
+    <section class="panel" id="batch-panel">
+      <div class="panel-head">
+        <h2 data-i18n="batchTitle">Route a whole bag</h2>
+        <p data-i18n="batchLede">Paste a shopping list or a clear-out list, one item per line (up to 25).</p>
+      </div>
+      <label class="sr-only" for="batch" data-i18n="batchLabel">Items, one per line</label>
+      <textarea id="batch" rows="4" data-i18n-placeholder="batchPlaceholder" placeholder="dead AA batteries&#10;greasy pizza box&#10;torn t-shirt&#10;empty shampoo bottle"></textarea>
+      <div class="row">
+        <button id="batch-run" class="secondary" data-i18n="batchRun">Route the list</button>
+        <button id="batch-fill" class="ghost" data-i18n="batchFill">Use a sample list</button>
+      </div>
+      <div id="batch-result" class="batch-result" aria-live="polite"></div>
+    </section>
+
+    <section class="stats" aria-label="Demo impact counter">
+      <div class="stat"><span id="stat-decisions">0</span><small data-i18n="statItems">items routed</small></div>
+      <div class="stat"><span id="stat-diverted">0 kg</span><small data-i18n="statDiverted">kept out of landfill</small></div>
+      <div class="stat"><span id="stat-co2e">0 kg</span><small data-i18n="statCo2">CO₂e avoided (est.)</small></div>
+      <div class="stat stat-action">
+        <button id="reset" class="ghost" data-i18n="reset">Reset demo</button>
+        <small data-i18n="resetNote">clears the counter above</small>
+      </div>
+    </section>
+
+    <section class="how">
+      <h2 data-i18n="howTitle">How it decides</h2>
+      <ol class="steps-explain">
+        <li data-i18n="how1"><strong>Read the item.</strong> A Naive Bayes model over words and character n-grams picks one of 15 material streams, and says how sure it is.</li>
+        <li data-i18n="how2"><strong>Apply your city's rules.</strong> A data-driven rule engine overrides the model where local practice differs — food waste, glass banks, greasy board, bulky stickers.</li>
+        <li data-i18n="how3"><strong>Admit uncertainty.</strong> Outside its vocabulary it returns “check locally” instead of guessing, and asks a clarifying question when the material is genuinely ambiguous.</li>
+        <li data-i18n="how4"><strong>Count the consequence.</strong> Each route carries an indicative CO₂e factor, so the demo counter shows what correct sorting is worth.</li>
+      </ol>
+      <p class="fineprint" data-i18n="fineprint">
+        Estimates are indicative, not a certified carbon calculation. See <code>docs/IMPACT_MODEL.md</code> in the repo.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer">Repath 1.1 · open source (MIT)</span>
+    <span><a href="/api/health">API health</a> · <a href="/api/catalog">Catalog JSON</a></span>
+  </footer>
+
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

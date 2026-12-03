@@ -1,0 +1,71 @@
+{"text": "two dead AA batteries from the TV remote", "label": "battery"}
+{"text": "old phone with a puffed battery", "label": "battery"}
+{"text": "gaming laptop battery", "label": "battery"}
+{"text": "electric bike battery pack", "label": "battery"}
+{"text": "wireless earbud charging case battery", "label": "battery"}
+{"text": "cracked iPad", "label": "e_waste"}
+{"text": "tangled charging cables", "label": "e_waste"}
+{"text": "old bluetooth speaker", "label": "e_waste"}
+{"text": "dead LED bulb", "label": "e_waste"}
+{"text": "broken rice cooker", "label": "e_waste"}
+{"text": "wired landline phone", "label": "e_waste"}
+{"text": "ripped denim shorts", "label": "textile"}
+{"text": "stained hoodie", "label": "textile"}
+{"text": "old running shoes", "label": "textile"}
+{"text": "linen tablecloth", "label": "textile"}
+{"text": "frayed bath mat", "label": "textile"}
+{"text": "kids rain boots", "label": "textile"}
+{"text": "empty soju bottle", "label": "glass"}
+{"text": "shattered glass tumbler", "label": "glass"}
+{"text": "empty pasta sauce jar", "label": "glass"}
+{"text": "glass baby bottle", "label": "glass"}
+{"text": "old hardback novel", "label": "paper"}
+{"text": "stack of old tax envelopes", "label": "paper"}
+{"text": "unwanted flyers", "label": "paper"}
+{"text": "used spiral notebook", "label": "paper"}
+{"text": "flattened delivery carton", "label": "cardboard"}
+{"text": "greasy pizza box from last night", "label": "cardboard"}
+{"text": "empty cereal carton", "label": "cardboard"}
+{"text": "empty shampoo bottle", "label": "plastic_rigid"}
+{"text": "plastic hummus tub", "label": "plastic_rigid"}
+{"text": "empty water bottle", "label": "plastic_rigid"}
+{"text": "plastic clamshell packaging for headphones", "label": "plastic_rigid"}
+{"text": "empty cat litter bucket", "label": "plastic_rigid"}
+{"text": "bag from the corner shop", "label": "plastic_film"}
+{"text": "plastic wrap from a delivery", "label": "plastic_film"}
+{"text": "empty frozen peas bag", "label": "plastic_film"}
+{"text": "coffee pod capsule", "label": "composite"}
+{"text": "potato peelings", "label": "food_scraps"}
+{"text": "leftover curry", "label": "food_scraps"}
+{"text": "overripe avocado", "label": "food_scraps"}
+{"text": "coffee filter with grounds", "label": "food_scraps"}
+{"text": "shrimp shells", "label": "residual"}
+{"text": "lawn clippings after mowing", "label": "yard_waste"}
+{"text": "bagged fallen leaves", "label": "yard_waste"}
+{"text": "pruned rose bushes", "label": "yard_waste"}
+{"text": "half-used can of white paint", "label": "hazardous"}
+{"text": "old car battery acid container", "label": "hazardous"}
+{"text": "unused antibiotic tablets", "label": "hazardous"}
+{"text": "bug spray can", "label": "hazardous"}
+{"text": "broken fluorescent kitchen light", "label": "hazardous"}
+{"text": "old three-seater couch", "label": "bulky"}
+{"text": "king size mattress topper", "label": "bulky"}
+{"text": "broken chest freezer", "label": "bulky"}
+{"text": "wooden desk", "label": "bulky"}
+{"text": "static exercise bike", "label": "bulky"}
+{"text": "cup noodle container", "label": "composite"}
+{"text": "protein bar wrapper", "label": "composite"}
+{"text": "juice box with a straw", "label": "composite"}
+{"text": "empty toothpaste tube", "label": "composite"}
+{"text": "foil-lined coffee bag", "label": "composite"}
+{"text": "disposable coffee cup", "label": "composite"}
+{"text": "soup can", "label": "metal"}
+{"text": "crushed beer can", "label": "metal"}
+{"text": "rusty tin of beans", "label": "metal"}
+{"text": "tinfoil from a baked potato", "label": "residual"}
+{"text": "old stainless steel wok", "label": "metal"}
+{"text": "empty battery pack from a toy car", "label": "battery"}
+{"text": "toothbrush with a battery inside", "label": "e_waste"}
+{"text": "torn pillowcase", "label": "textile"}
+{"text": "empty glass soy sauce bottle", "label": "glass"}
+{"text": "shredded bank statements", "label": "paper"}

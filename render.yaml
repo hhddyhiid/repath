@@ -1,0 +1,18 @@
+# Render blueprint — one click from repo to a public HTTPS demo.
+# Repath is a standard-library Python service, so the Docker image is the whole deploy.
+services:
+  - type: web
+    name: repath
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 8000
+      - key: REPATH_QUIET
+        value: "1"

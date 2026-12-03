@@ -1,0 +1,2179 @@
+{
+  "categories": {
+    "battery": {
+      "label": "Batteries",
+      "hint": "Cells, packs, power banks"
+    },
+    "e_waste": {
+      "label": "Small electronics",
+      "hint": "Anything with a plug, cable or chip"
+    },
+    "textile": {
+      "label": "Clothing & textiles",
+      "hint": "Clothes, shoes, bedding, fabric"
+    },
+    "glass": {
+      "label": "Glass",
+      "hint": "Bottles and jars"
+    },
+    "paper": {
+      "label": "Paper",
+      "hint": "Newspaper, office paper, mail"
+    },
+    "cardboard": {
+      "label": "Cardboard",
+      "hint": "Boxes and cartons"
+    },
+    "plastic_rigid": {
+      "label": "Rigid plastic",
+      "hint": "Bottles, tubs, tubs, buckets"
+    },
+    "plastic_film": {
+      "label": "Soft plastic film",
+      "hint": "Bags, wrap, mailers"
+    },
+    "food_scraps": {
+      "label": "Food scraps",
+      "hint": "Kitchen and plate waste"
+    },
+    "yard_waste": {
+      "label": "Yard & garden waste",
+      "hint": "Clippings, leaves, branches"
+    },
+    "hazardous": {
+      "label": "Hazardous waste",
+      "hint": "Chemicals, paint, bulbs, medicine"
+    },
+    "bulky": {
+      "label": "Bulky items",
+      "hint": "Furniture and large appliances"
+    },
+    "composite": {
+      "label": "Mixed-material items",
+      "hint": "Laminated, lined or bonded products"
+    },
+    "residual": {
+      "label": "Non-recyclable (volume-rate bag)",
+      "hint": "Shells, bones, foil, toys, coated paper — Seoul sends these to 종량제"
+    },
+    "metal": {
+      "label": "Metal",
+      "hint": "Cans, foil, scrap metal"
+    }
+  },
+  "routes": {
+    "reuse_repair": {
+      "label": "Repair and keep using",
+      "kind": "action",
+      "steps": [
+        "Check whether a repair cafe, maker space or the manufacturer's spare-parts shop covers it.",
+        "If it still works, list it for resale or give it away in a local group."
+      ],
+      "prep": [
+        "Photograph the item and note what is broken before you list it."
+      ],
+      "caution": "This is the highest-value route: every repaired item avoids a whole new product."
+    },
+    "donate": {
+      "label": "Donate or resell",
+      "kind": "dropoff",
+      "steps": [
+        "Wash or wipe the item and check it is complete.",
+        "Take it to a charity shop, swap shelf or community donation point."
+      ],
+      "prep": [
+        "Bag pairs together (shoes, gloves) so nothing is lost."
+      ],
+      "caution": "Only donate items you would give a friend; unusable donations become waste downstream."
+    },
+    "textile_bank": {
+      "label": "Textile bank",
+      "kind": "dropoff",
+      "steps": [
+        "Put clean textiles in a tied bag.",
+        "Use a clothing collection bin or a charity door-to-door pickup."
+      ],
+      "prep": [
+        "Keep dry: wet textiles in a bank are usually sent to landfill."
+      ],
+      "caution": "Worn-out fabric still has value as fibre, but only if it is clean and dry."
+    },
+    "recycle_containers": {
+      "label": "Mixed containers recycling",
+      "kind": "curbside",
+      "steps": [
+        "Empty and rinse the container.",
+        "Remove caps and lids only if your programme asks for it; otherwise leave them on.",
+        "Drop it loose in the container bin (never in a closed bag)."
+      ],
+      "prep": [
+        "A quick rinse is enough; it does not need to be dishwasher clean."
+      ],
+      "caution": "Food residue is the number one cause of recycling being rejected at the sorting plant."
+    },
+    "recycle_glass": {
+      "label": "Glass bottle bank",
+      "kind": "dropoff",
+      "steps": [
+        "Empty and rinse the bottle or jar.",
+        "Leave the cap off unless your local scheme says otherwise.",
+        "Place it in the glass igloo by colour where the bank separates colours."
+      ],
+      "prep": [
+        "Do not wrap glass in paper or plastic; the optical sorter cannot see through it."
+      ],
+      "caution": "Drinking glasses, mirrors and oven-proof glass melt at different temperatures and spoil a whole batch."
+    },
+    "recycle_paper": {
+      "label": "Paper and cardboard recycling",
+      "kind": "curbside",
+      "steps": [
+        "Flatten boxes and keep paper dry.",
+        "Put it loose in the paper bin, not inside another box."
+      ],
+      "prep": [
+        "Remove plastic tape and polystyrene inserts."
+      ],
+      "caution": "Greasy or wet paper contaminates the batch; compost or bin it instead."
+    },
+    "recycle_metal": {
+      "label": "Metal recycling",
+      "kind": "curbside",
+      "steps": [
+        "Rinse cans and squash them to save space.",
+        "Put them in the metal or containers bin."
+      ],
+      "prep": [
+        "Sharp lids go inside the can and the can is pinched shut."
+      ],
+      "caution": "Metal is the highest-value material in the bin; keeping it out of general waste pays for the collection."
+    },
+    "recycle_soft_plastic": {
+      "label": "Soft plastic drop-off",
+      "kind": "dropoff",
+      "steps": [
+        "Collect clean, dry film in one bag.",
+        "Drop it in a supermarket soft-plastic collection point."
+      ],
+      "prep": [
+        "Stretch test: if the film tears like paper, it is not soft plastic."
+      ],
+      "caution": "Soft plastic jams sorting machinery, so it never belongs in a curbside mixed bin."
+    },
+    "compost": {
+      "label": "Food waste / compost",
+      "kind": "curbside",
+      "steps": [
+        "Drain liquid and remove packaging.",
+        "Put scraps in the food-waste bin or your home composter."
+      ],
+      "prep": [
+        "No plastic bags, even compostable ones, unless your programme explicitly accepts them."
+      ],
+      "caution": "Food in landfill produces methane; separated food waste avoids most of that."
+    },
+    "yard_collection": {
+      "label": "Yard waste collection",
+      "kind": "curbside",
+      "steps": [
+        "Cut branches to the length your service accepts.",
+        "Use paper yard bags or a marked reusable container."
+      ],
+      "prep": [
+        "No soil, stones or plastic bags in the yard bin."
+      ],
+      "caution": "Composting yard waste returns carbon to soil instead of generating landfill methane."
+    },
+    "hazardous_dropoff": {
+      "label": "Hazardous waste drop-off",
+      "kind": "dropoff",
+      "steps": [
+        "Keep the item in its original container with the label readable.",
+        "Take it to a household hazardous waste site or a pharmacy take-back point.",
+        "Never pour it down a drain or into a general bin."
+      ],
+      "prep": [
+        "Transport in a box so spills stay contained."
+      ],
+      "caution": "One battery or solvent can ruin a whole collection vehicle and its load."
+    },
+    "ewaste_dropoff": {
+      "label": "E-waste drop-off",
+      "kind": "dropoff",
+      "steps": [
+        "Back up and erase personal data first.",
+        "Remove batteries if they come out easily and take them separately.",
+        "Hand it in at an e-waste point, retailer take-back or municipal site."
+      ],
+      "prep": [
+        "Keep the charger with the device if it still works."
+      ],
+      "caution": "E-waste contains copper, gold and cobalt worth recovering, plus toxic metals that must not be landfilled."
+    },
+    "bulky_pickup": {
+      "label": "Bulky waste booking",
+      "kind": "booking",
+      "steps": [
+        "Book a bulky-item collection with your municipal service or a licensed hauler.",
+        "Attach the required sticker or reference number.",
+        "Put it out the evening before the booked slot, not earlier."
+      ],
+      "prep": [
+        "Empty fridges and freezers 24 hours before collection."
+      ],
+      "caution": "Unbooked bulky waste is usually treated as illegal dumping."
+    },
+    "general_waste": {
+      "label": "General waste (landfill)",
+      "kind": "curbside",
+      "steps": [
+        "Bag it in the approved bag for your area.",
+        "Put it out on the collection day."
+      ],
+      "prep": [
+        "Wrap broken glass or sharp items in several layers and label the bag."
+      ],
+      "caution": "This is the route we want to use least; it is the one that ends in landfill or incineration."
+    },
+    "check_locally": {
+      "label": "Check your local service",
+      "kind": "verify",
+      "steps": [
+        "The item is ambiguous for this profile, so confirm with the local waste service before binning it.",
+        "If in doubt, use a drop-off point rather than the general bin."
+      ],
+      "prep": [],
+      "caution": "Guessing is what causes contamination; a 20-second check is cheaper than a rejected load."
+    },
+    "carton_bank": {
+      "label": "Drink carton collection (종이팩)",
+      "kind": "dropoff",
+      "steps": [
+        "Empty, rinse and flatten the carton.",
+        "Drop it in the dedicated drink-carton bin (종이팩 전용 수거함), not the paper bin."
+      ],
+      "prep": [
+        "Remove the plastic straw and cap if it has one."
+      ],
+      "caution": "Drink cartons are plastic-lined; mixed with paper they lower the value of the whole bale."
+    },
+    "styrofoam_dropoff": {
+      "label": "Clean styrofoam drop-off",
+      "kind": "dropoff",
+      "steps": [
+        "Remove tape, labels and any food residue.",
+        "Put clean styrofoam in the marked recycling bag at the apartment recycling point."
+      ],
+      "prep": [
+        "Only clean, unbranded foam is accepted; stained foam is general waste."
+      ],
+      "caution": "Food-stained foam cannot be recycled and contaminates the collection."
+    },
+    "deposit_return": {
+      "label": "Bottle deposit return (공병 보증금)",
+      "kind": "dropoff",
+      "steps": [
+        "Do not crush or break the bottle.",
+        "Return it to a supermarket or liquor store counter for the deposit, or put it in the glass recycling point."
+      ],
+      "prep": [
+        "Empty and rinse; keep the label on so the bottle can be identified."
+      ],
+      "caution": "A returned bottle is refilled or remelted at a fraction of the cost of a new one."
+    }
+  },
+  "profiles": {
+    "seoul": {
+      "name": "Seoul, KR",
+      "region_note": "Volume-rate bag system, mandatory food-waste separation, separate glass/metal/plastic/paper.",
+      "base_route": {
+        "battery": "hazardous_dropoff",
+        "e_waste": "ewaste_dropoff",
+        "textile": "textile_bank",
+        "glass": "recycle_glass",
+        "paper": "recycle_paper",
+        "cardboard": "recycle_paper",
+        "plastic_rigid": "recycle_containers",
+        "plastic_film": "recycle_soft_plastic",
+        "food_scraps": "compost",
+        "yard_waste": "yard_collection",
+        "hazardous": "hazardous_dropoff",
+        "bulky": "bulky_pickup",
+        "composite": "general_waste",
+        "residual": "general_waste",
+        "metal": "recycle_metal"
+      },
+      "where": {
+        "hazardous_dropoff": "주민센터 collection box or apartment battery/fluorescent-lamp box",
+        "ewaste_dropoff": "주민센터, large electronics store, or the apartment e-waste cage",
+        "textile_bank": "Clothing donation bin (의류 수거함) in your block",
+        "compost": "Apartment food-waste bin with an RFID card (음식물쓰레기 수거함)",
+        "bulky_pickup": "Apply for a bulky-waste sticker (대형폐기물 스티커) at the 주민센터 or online",
+        "recycle_soft_plastic": "Supermarket film collection box or the apartment 비닐류 bag",
+        "general_waste": "Volume-rate bag (종량제 봉투) sold at any convenience store",
+        "recycle_glass": "Glass recycling point (재활용 정거장) at the apartment complex or 주민센터",
+        "deposit_return": "Supermarket or liquor store bottle-return counter, or the glass recycling point",
+        "recycle_paper": "Paper recycling bin (종이류 함) at the apartment recycling point",
+        "recycle_containers": "Recycling station (재활용품 분리배출함) — plastics, cans and glass separated",
+        "recycle_metal": "Recycling station can/metal bin (고철·캔)",
+        "carton_bank": "Drink-carton bin (종이팩 전용 수거함) at the 주민센터 or apartment complex",
+        "styrofoam_dropoff": "Apartment recycling point, clean-styrofoam bag",
+        "donate": "Local reuse shop (재활용 센터) or a community swap shelf",
+        "yard_collection": "District yard-waste collection (가지치기 쓰레기) — check your district day"
+      },
+      "condition_rules": [
+        {
+          "id": "seoul-textile-like-new",
+          "when": {
+            "category": "textile",
+            "condition": "good"
+          },
+          "route": "donate",
+          "note": "Wearable clothing has more value donated than baled.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-glass-broken",
+          "when": {
+            "category": "glass",
+            "condition": "broken"
+          },
+          "route": "general_waste",
+          "note": "깨진 유리는 종량제: wrap it in newspaper and label the bag; never put it in a bottle bank.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-plastic-dirty",
+          "when": {
+            "category": "plastic_rigid",
+            "condition": "dirty"
+          },
+          "route": "general_waste",
+          "note": "Food-soaked rigid plastic cannot be rinsed clean enough to recycle.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-electronics-working",
+          "when": {
+            "category": "e_waste",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken",
+              "형광등"
+            ]
+          },
+          "route": "donate",
+          "note": "Working devices are worth far more reused than shredded.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-bulky-working",
+          "when": {
+            "category": "bulky",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken"
+            ]
+          },
+          "route": "donate",
+          "note": "A working appliance or furniture piece can be rehomed before booking a pickup.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        }
+      ],
+      "text_rules": [
+        {
+          "id": "seoul-pizza-food",
+          "when": {
+            "contains": [
+              "pizza",
+              "피자"
+            ],
+            "contains_not": [
+              "box",
+              "박스",
+              "carton",
+              "tray",
+              "쟁반",
+              "상자",
+              "봉투"
+            ]
+          },
+          "route": "compost",
+          "note": "남은 피자는 음식물쓰레기입니다 — 상자(종이/종량제)와 구분합니다. Leftover pizza is food waste; only the box has a stream question.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-spoiled-food",
+          "when": {
+            "contains": [
+              "wilted",
+              "mouldy",
+              "moldy",
+              "rotten",
+              "spoiled",
+              "overripe",
+              "stale",
+              "시든",
+              "상한",
+              "곰팡이"
+            ]
+          },
+          "route": "compost",
+          "note": "상한 음식·시든 채소는 음식물쓰레기로 배출합니다. A rule rather than a guess: the classifier often hesitates on these words.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-greasy-pizza-box",
+          "when": {
+            "all_of_any": [
+              [
+                "pizza",
+                "피자"
+              ],
+              [
+                "greasy",
+                "oily",
+                "food-soaked",
+                "grease",
+                "기름",
+                "오염"
+              ]
+            ]
+          },
+          "route": "general_waste",
+          "note": "기름 오염 → 종량제 봉투. A greasy or food-soaked pizza box is not 종이류 and not 음식물쓰레기: it goes in the paid volume-rate bag.",
+          "source_url": "https://www.bsbukgu.go.kr/index.bsbukgu?menuCd=DOM_000000103005001001"
+        },
+        {
+          "id": "seoul-clean-pizza-box",
+          "when": {
+            "contains": [
+              "pizza",
+              "피자"
+            ],
+            "contains_not": [
+              "greasy",
+              "oily",
+              "food-soaked",
+              "grease",
+              "기름",
+              "오염"
+            ]
+          },
+          "route": "recycle_paper",
+          "note": "A clean pizza box is 종이류: flatten it, keep it dry, paper bin.",
+          "source_url": "https://www.bsbukgu.go.kr/index.bsbukgu?menuCd=DOM_000000103005001001"
+        },
+        {
+          "id": "seoul-paper-coating",
+          "when": {
+            "contains": [
+              "코팅된 종이",
+              "비닐코팅",
+              "코팅 광고지",
+              "택배 전표",
+              "택배전표",
+              "waybill",
+              "사진용지",
+              "사진 인화지",
+              "photo paper",
+              "종이호일",
+              "parchment",
+              "색지",
+              "사용한 화장지",
+              "화장지",
+              "방수 포스터"
+            ]
+          },
+          "route": "general_waste",
+          "note": "서울시 기준: 양면 코팅 종이컵, 비닐코팅 광고지, 금속이 박힌 복합 종이, 택배전표, 사진용지, 종이호일, 화장지, 방수 포스터는 종이류가 아니라 종량제입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-insulated-box",
+          "when": {
+            "all_of_any": [
+              [
+                "보냉",
+                "insulated",
+                "foil-lined",
+                "foil lined",
+                "cooler bag"
+              ],
+              [
+                "상자",
+                "box",
+                "pack",
+                "택배",
+                "delivery"
+              ]
+            ]
+          },
+          "route": "general_waste",
+          "note": "보냉 택배 상자는 알루미늄박·비닐 안감 때문에 재활용되지 않습니다 → 종량제. Seoul's 2025 criteria open with this exact case ('택배 상자도 무조건 재활용? 아니에요!').",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-big-plastic",
+          "when": {
+            "contains": [
+              "낚싯대",
+              "fishing rod",
+              "유모차",
+              "stroller",
+              "보행기",
+              "여행용 트렁크",
+              "여행 가방",
+              "캐리어",
+              "suitcase",
+              "골프가방",
+              "golf bag"
+            ]
+          },
+          "route": "bulky_pickup",
+          "note": "대형 플라스틱 제품(낚싯대·유모차·보행기·여행용 트렁크·골프가방)은 대형폐기물로 신고 후 배출합니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-battery-device",
+          "when": {
+            "all_of_any": [
+              [
+                "toy",
+                "toys",
+                "장난감",
+                "완구",
+                "toothbrush",
+                "칫솔",
+                "electric toothbrush",
+                "device"
+              ],
+              [
+                "battery",
+                "batteries",
+                "건전지",
+                "배터리"
+              ]
+            ]
+          },
+          "route": "ewaste_dropoff",
+          "note": "배터리가 들어 있는 완구·칫솔 같은 제품은 초소형 전자제품 배출함으로 통째로 배출합니다(배터리를 따로 빼지 않아도 됩니다).",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-umbrella",
+          "when": {
+            "contains": [
+              "umbrella",
+              "우산"
+            ]
+          },
+          "route": "bulky_pickup",
+          "note": "부러진 우산은 대형폐기물 스티커 대상입니다(아주 작은 양산은 종량제).",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-cotton-bedding",
+          "when": {
+            "contains": [
+              "솜이불",
+              "솜 이불",
+              "솜쿠션",
+              "cotton duvet",
+              "cotton-filled duvet",
+              "cotton filled duvet",
+              "cotton quilt",
+              "cotton-filled quilt"
+            ]
+          },
+          "route": "bulky_pickup",
+          "note": "솜이불·솜쿠션은 종량제 봉투가 아니라 대형폐기물입니다 — 스티커를 붙여 배출합니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-unrecyclable-textile",
+          "when": {
+            "contains": [
+              "헌가방",
+              "헌 가방",
+              "used handbag",
+              "handbag",
+              "헌신발",
+              "헌 신발",
+              "worn-out shoes",
+              "torn shoes",
+              "재활용 불가"
+            ]
+          },
+          "route": "general_waste",
+          "note": "재활용이 어려운 헌옷·헌신발·헌가방은 의류 수거함이 아니라 종량제입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-onion-net",
+          "when": {
+            "contains": [
+              "양파망",
+              "onion net",
+              "net bag",
+              "그물망"
+            ]
+          },
+          "route": "recycle_soft_plastic",
+          "note": "양파망·그물망은 비닐류로 분리배출합니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-fruit-net",
+          "when": {
+            "contains": [
+              "과일망",
+              "과일 포장 망",
+              "과일 포장망",
+              "fruit net",
+              "foam net"
+            ]
+          },
+          "route": "general_waste",
+          "note": "과일 포장용 망(발포스티렌)은 비닐류가 아니라 종량제입니다 — 양파망과 다릅니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-milk-carton",
+          "when": {
+            "contains": [
+              "milk carton",
+              "juice carton",
+              "우유팩",
+              "우유 팩",
+              "종이팩",
+              "두유팩",
+              "주스팩",
+              "주스 팩",
+              "쥬스팩",
+              "쥬스 팩",
+              "음료팩",
+              "음료 팩",
+              "juice box",
+              "milk pack",
+              "tetra pak",
+              "tetrapak",
+              "tetra"
+            ]
+          },
+          "route": "carton_bank",
+          "note": "Drink cartons are plastic-lined and collected separately in the 종이팩 전용 수거함.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-soju-bottle",
+          "when": {
+            "contains": [
+              "soju",
+              "소주",
+              "beer bottle",
+              "맥주병",
+              "공병",
+              "empty beer"
+            ]
+          },
+          "route": "deposit_return",
+          "note": "소주·맥주 bottles carry a 공병 보증금; return them to a shop counter or the glass point.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-fairy-lights",
+          "when": {
+            "contains": [
+              "fairy lights",
+              "string lights",
+              "christmas lights",
+              "트리 전구",
+              "조명줄",
+              "led lights",
+              "led 조명줄"
+            ],
+            "contains_not": [
+              "working",
+              "작동",
+              "새것",
+              "like new",
+              "good condition"
+            ]
+          },
+          "route": "ewaste_dropoff",
+          "note": "전지·전구가 달린 장식 조명은 폐가전(초소형 전자제품)으로 배출하고, 건전지는 따로 빼서 전지류 수거함에 넣습니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-fluorescent",
+          "when": {
+            "contains": [
+              "fluorescent",
+              "형광등",
+              "cfl",
+              "tube light",
+              "neon tube",
+              "삼파장"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Fluorescent tubes contain mercury and go in the 폐형광등 collection box, never the general bag.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-medicine",
+          "when": {
+            "contains": [
+              "medicine",
+              "tablets",
+              "antibiotic",
+              "prescription",
+              "의약품",
+              "폐의약품",
+              "알약",
+              "처방전"
+            ],
+            "contains_not": [
+              "포장",
+              "포장재",
+              "blister",
+              "packaging",
+              "용기",
+              "상자"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Take medicines to a pharmacy or 보건소 take-back box; do not flush or bin them.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-thermal-receipt",
+          "when": {
+            "contains": [
+              "receipt",
+              "thermal",
+              "영수증"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Thermal (감열지) receipts are coated and are not recyclable as paper.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-mirror",
+          "when": {
+            "contains": [
+              "mirror",
+              "거울"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Mirror glass is silvered and melts differently from container glass.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-glass-coated",
+          "when": {
+            "contains": [
+              "크리스탈",
+              "crystal",
+              "판유리",
+              "창유리",
+              "window glass",
+              "window pane",
+              "강화유리",
+              "tempered glass",
+              "내열유리",
+              "borosilicate",
+              "조명기구용 유리",
+              "유리 뚜껑",
+              "거울"
+            ]
+          },
+          "route": "general_waste",
+          "note": "코팅·색유리, 내열유리, 크리스탈, 판유리, 조명기구용 유리는 병류로 재활용되지 않습니다 — 소량은 종량제, 다량은 특수규격마대입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-ceramic",
+          "when": {
+            "contains": [
+              "ceramic",
+              "porcelain",
+              "mug",
+              "plate",
+              "도자기",
+              "자기",
+              "머그컵",
+              "사기그릇"
+            ]
+          },
+          "route": "general_waste",
+          "note": "도자기·사기 is kiln-fired above container-glass temperature; wrap it and use 종량제.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-styrofoam-construction",
+          "when": {
+            "contains": [
+              "건축용 스티로폼",
+              "건축용",
+              "단열재",
+              "construction styrofoam",
+              "insulation foam"
+            ]
+          },
+          "route": "bulky_pickup",
+          "note": "건축용 내·외장재 스티로폼은 분리배출 대상이 아니라 대형폐기물입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-styrofoam-dirty",
+          "when": {
+            "all_of_any": [
+              [
+                "styrofoam",
+                "스티로폼",
+                "foam box",
+                "polystyrene",
+                "스치로폼"
+              ],
+              [
+                "food-stained",
+                "stained",
+                "dirty",
+                "greasy",
+                "food",
+                "음식물",
+                "묻은",
+                "오염"
+              ]
+            ]
+          },
+          "route": "general_waste",
+          "note": "음식물 묻은 스티로폼은 종량제. Food-stained foam cannot be recycled.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-styrofoam-clean",
+          "when": {
+            "contains": [
+              "styrofoam",
+              "스티로폼",
+              "foam box",
+              "polystyrene",
+              "스치로폼"
+            ],
+            "contains_not": [
+              "food-stained",
+              "stained",
+              "dirty",
+              "greasy",
+              "food",
+              "음식물",
+              "묻은",
+              "오염"
+            ]
+          },
+          "route": "styrofoam_dropoff",
+          "note": "깨끗한 스티로폼 is 분리배출: remove tape and labels, clean-foam bag.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-pyrex",
+          "when": {
+            "contains": [
+              "pyrex",
+              "borosilicate",
+              "ovenproof",
+              "내열유리"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Oven-proof glass has a different melting point and spoils a bottle batch.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-cooking-oil",
+          "when": {
+            "contains": [
+              "cooking oil",
+              "frying oil",
+              "used oil",
+              "폐식용유",
+              "식용유"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Used cooking oil is collected separately and turned into biodiesel.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-coffee-pod",
+          "when": {
+            "contains": [
+              "coffee pod",
+              "capsule",
+              "pod",
+              "커피 캡슐",
+              "캡슐커피",
+              "네스프레소"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Most pods are mixed plastic and aluminium; a mixed-material pod is 종량제.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-paint-empty",
+          "when": {
+            "contains": [
+              "paint",
+              "thinner",
+              "solvent",
+              "varnish",
+              "페인트",
+              "시너",
+              "신나"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Even a dry paint tin with residue is household hazardous waste here.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-pressurised-can",
+          "when": {
+            "contains": [
+              "부탄가스",
+              "butane",
+              "락카",
+              "lacquer",
+              "스프레이",
+              "aerosol"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "내용물이 남은 부탄가스·락카·스프레이는 폭발 위험이 있어 특수규격마대로 배출합니다(가스는 통풍되는 곳에서 제거).",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-bubble-wrap",
+          "when": {
+            "contains": [
+              "bubble wrap",
+              "bubblewrap",
+              "에어캡",
+              "뽁뽁이",
+              "air cap"
+            ]
+          },
+          "route": "recycle_soft_plastic",
+          "note": "뽁뽁이 is flattened and put in 비닐류.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-film-bag",
+          "when": {
+            "contains": [
+              "bread bag",
+              "chip packet",
+              "crisp packet",
+              "produce bag",
+              "과자 봉지",
+              "비닐봉지",
+              "비닐봉투",
+              "봉투"
+            ]
+          },
+          "route": "recycle_soft_plastic",
+          "note": "Clean 비닐류 — bread bags, snack packets emptied of crumbs, produce bags — go in the soft-plastic collection, never with food waste.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-padded-envelope",
+          "when": {
+            "contains": [
+              "padded envelope",
+              "padded mailer",
+              "bubble envelope",
+              "에어캡 봉투",
+              "에어캡봉투",
+              "완충 봉투",
+              "mailing envelope",
+              "padded mailing",
+              "완충재 봉투"
+            ]
+          },
+          "route": "general_waste",
+          "note": "에어캡(완충) 봉투는 종이와 비닐이 붙어 있어 종이류로 재활용되지 않습니다 — 종량제 또는 비닐류로 배출합니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-film-not-recyclable",
+          "when": {
+            "contains": [
+              "식탁보",
+              "tablecloth",
+              "고무호스",
+              "rubber hose",
+              "노끈",
+              "twine",
+              "현수막",
+              "banner"
+            ]
+          },
+          "route": "general_waste",
+          "note": "오염된 랩필름, 비닐 식탁보, 고무호스, 노끈, 현수막은 비닐류가 아니라 종량제입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-flooring",
+          "when": {
+            "contains": [
+              "장판",
+              "돗자리",
+              "천막",
+              "vinyl floor",
+              "flooring",
+              "picnic mat",
+              "tent"
+            ]
+          },
+          "route": "bulky_pickup",
+          "note": "장판·돗자리·천막은 비닐류가 아니라 대형폐기물입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-paper-cup",
+          "when": {
+            "contains": [
+              "paper cup",
+              "종이컵",
+              "disposable cup"
+            ]
+          },
+          "route": "general_waste",
+          "note": "코팅 종이컵은 종량제: the plastic lining means the cup is not 종이류.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-chopsticks",
+          "when": {
+            "contains": [
+              "chopstick",
+              "젓가락"
+            ]
+          },
+          "route": "general_waste",
+          "note": "일회용 나무젓가락은 종량제.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-bedding",
+          "when": {
+            "contains": [
+              "duvet",
+              "comforter",
+              "quilt",
+              "blanket",
+              "pillow",
+              "이불",
+              "담요",
+              "베개"
+            ]
+          },
+          "route": "general_waste",
+          "note": "침구류 is not a wearable textile: 종량제, or a 대형폐기물 sticker if it is bulky.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        }
+      ],
+      "source_url": "https://news.seoul.go.kr/env/archives/564022",
+      "source_note": "Seoul 2025 standard separation criteria, cross-checked item by item against district guidance (Busan Buk-gu, Incheon Michuhol-gu, Gangseo-gu food-waste rules).",
+      "route_labels": {
+        "recycle_glass": "Glass bottle bank (재활용 정거장)",
+        "deposit_return": "Bottle deposit return (공병 보증금)",
+        "recycle_paper": "Paper and cardboard recycling (종이류)",
+        "recycle_containers": "Recycling station (재활용품 분리배출함)",
+        "recycle_metal": "Metal recycling (고철·캔)",
+        "recycle_soft_plastic": "Soft plastic collection (비닐류)",
+        "compost": "Food waste / compost (음식물쓰레기)",
+        "general_waste": "General waste — volume-rate bag (종량제 봉투)",
+        "hazardous_dropoff": "Hazardous waste drop-off (주민센터 수거함)",
+        "ewaste_dropoff": "E-waste drop-off (폐가전 수거)",
+        "textile_bank": "Textile bank (의류 수거함)",
+        "bulky_pickup": "Bulky waste booking (대형폐기물 스티커)",
+        "donate": "Donate or resell (기부·중고 판매)",
+        "carton_bank": "Drink carton collection (종이팩 전용 수거함)",
+        "styrofoam_dropoff": "Clean styrofoam drop-off (스티로폼 분리배출)"
+      },
+      "guards": [
+        {
+          "id": "seoul-guard-bones",
+          "when": {
+            "category": "food_scraps",
+            "contains": [
+              "bone",
+              "뼈"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "육류·생선의 뼈는 음식물쓰레기가 아닙니다 → 종량제 봉투. Meat and fish bones are listed as non-food in the Seoul criteria, so a 'bone' hit can never resolve to compost.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-shells",
+          "when": {
+            "category_in": [
+              "food_scraps",
+              "yard_waste"
+            ],
+            "contains": [
+              "shell",
+              "껍데기",
+              "계란 껍질",
+              "계란껍질",
+              "달걀 껍질",
+              "달걀껍질",
+              "메추리알 껍질",
+              "egg shell",
+              "eggshell"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "어패류·조개 껍데기와 달걀 껍질은 음식물쓰레기가 아닙니다 → 종량제. Shells (seafood, egg) are excluded from 음식물쓰레기 by the Seoul criteria.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-peels",
+          "when": {
+            "contains": [
+              "onion peel",
+              "onion skin",
+              "양파 껍질",
+              "양파껍질",
+              "마늘 껍질",
+              "마늘껍질",
+              "garlic peel",
+              "garlic skin",
+              "귤 껍질",
+              "귤껍질",
+              "감귤 껍질",
+              "citrus peel",
+              "tangerine peel",
+              "파 뿌리",
+              "대파 뿌리",
+              "옥수수 껍질",
+              "corn husk",
+              "orange peel",
+              "orange peels",
+              "오렌지 껍질",
+              "딱딱한 과일 껍데기",
+              "pineapple peel"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "양파·마늘·감귤·오렌지 껍질과 채소 뿌리, 딱딱한 과일 껍데기는 음식물쓰레기가 아닙니다 → 종량제. Banana and apple peel are not on this list.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-guard-tea-bags",
+          "when": {
+            "contains": [
+              "tea bag",
+              "tea bags",
+              "teabag",
+              "teabags",
+              "티백"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "티백(티 봉지)은 음식물쓰레기가 아닙니다 → 종량제. Tea bags are excluded from food waste; only the loose leaves are compostable.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-guard-fruit-stones",
+          "when": {
+            "contains": [
+              "peach pit",
+              "plum pit",
+              "cherry pit",
+              "복숭아씨",
+              "자두씨",
+              "체리씨"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "복숭아·자두 같은 핵과의 씨는 음식물쓰레기가 아닙니다 → 종량제.",
+          "source_url": "https://www.gangseo.seoul.kr/env/env010201"
+        },
+        {
+          "id": "seoul-guard-toys",
+          "when": {
+            "contains": [
+              "toy",
+              "toys",
+              "장난감",
+              "완구"
+            ],
+            "contains_not": [
+              "battery",
+              "batteries",
+              "건전지",
+              "배터리",
+              "electric",
+              "전동"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "혼합재질 완구·문구류는 종량제입니다(배터리가 들어 있으면 초소형 전자제품 수거함). Mixed-material toys are not plastic packaging.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-hangers",
+          "when": {
+            "contains": [
+              "hanger",
+              "hangers",
+              "옷걸이"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "옷걸이는 종량제입니다 (드라이클리닝점에 돌려주는 편이 낫습니다). Hangers are not packaging plastic, metal or textile.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-cd",
+          "when": {
+            "words": [
+              "cd",
+              "cds",
+              "dvd",
+              "dvds"
+            ],
+            "contains_not": [
+              "player",
+              "drive",
+              "플레이어",
+              "드라이브",
+              "rom",
+              "롬"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "CD·DVD와 케이스는 종량제입니다. Optical discs are mixed polycarbonate and are not a packaging stream.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-foil",
+          "when": {
+            "contains": [
+              "foil",
+              "호일",
+              "은박지"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "알루미늄 호일·은박지는 종량제입니다. Thin household foil is food-soiled and too small for the metal stream.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-toothbrush",
+          "when": {
+            "contains": [
+              "toothbrush",
+              "toothbrushes",
+              "칫솔"
+            ],
+            "contains_not": [
+              "electric",
+              "전동",
+              "충전",
+              "usb",
+              "battery",
+              "batteries",
+              "건전지",
+              "배터리"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "칫솔은 종량제입니다(전동 칫솔은 초소형 전자제품). A manual toothbrush is mixed plastic, not e-waste.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-rubber-gloves",
+          "when": {
+            "contains": [
+              "rubber glove",
+              "rubber gloves",
+              "고무장갑",
+              "고무 장갑"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "고무장갑은 종량제입니다. Rubber gloves are not clothing and cannot go in the 의류 수거함.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-led-bulb",
+          "when": {
+            "all_of_any": [
+              [
+                "led"
+              ],
+              [
+                "bulb",
+                "bulbs",
+                "lamp",
+                "lamps",
+                "전구",
+                "조명"
+              ]
+            ],
+            "contains_not": [
+              "tv",
+              "television",
+              "monitor",
+              "screen",
+              "모니터"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "깨진 LED 전구·조명은 소량이면 종량제입니다(형광등은 폐형광등 수거함). A broken LED lamp is not e-waste.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-cling-film",
+          "when": {
+            "contains": [
+              "cling film",
+              "cling wrap",
+              "plastic wrap",
+              "랩",
+              "비닐랩",
+              "셀로판"
+            ],
+            "contains_not": [
+              "laptop",
+              "랩탑"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "랩( cling film )은 얇고 음식물이 묻어 종량제입니다. Seoul does not take household wrap as 비닐류.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        }
+      ]
+    },
+    "hongkong": {
+      "name": "Hong Kong, HK",
+      "region_note": "Glass bottle collection points, WEEE·PARK for appliances, GREEN@COMMUNITY stations for e-waste and small items.",
+      "base_route": {
+        "battery": "hazardous_dropoff",
+        "e_waste": "ewaste_dropoff",
+        "textile": "textile_bank",
+        "glass": "recycle_glass",
+        "paper": "recycle_paper",
+        "cardboard": "recycle_paper",
+        "plastic_rigid": "recycle_containers",
+        "plastic_film": "general_waste",
+        "food_scraps": "compost",
+        "yard_waste": "general_waste",
+        "hazardous": "hazardous_dropoff",
+        "bulky": "bulky_pickup",
+        "composite": "general_waste",
+        "residual": "general_waste",
+        "metal": "recycle_metal"
+      },
+      "where": {
+        "recycle_glass": "Glass bottle collection point (GREEN@COMMUNITY or housing estate)",
+        "ewaste_dropoff": "WEEE·PARK / GREEN@COMMUNITY station",
+        "hazardous_dropoff": "GREEN@COMMUNITY station or mobile collection point",
+        "bulky_pickup": "Book through the Food and Environmental Hygiene Department for large items",
+        "compost": "Food waste smart bin at a housing estate, if one is installed",
+        "textile_bank": "Charity clothing collection point"
+      },
+      "condition_rules": [
+        {
+          "id": "hk-textile-like-new",
+          "when": {
+            "category": "textile",
+            "condition": "good"
+          },
+          "route": "donate",
+          "note": "Good-condition clothing is better donated than dropped in a bank.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-glass-broken",
+          "when": {
+            "category": "glass",
+            "condition": "broken"
+          },
+          "route": "general_waste",
+          "note": "Broken glass cannot go into a bottle bank; wrap and bin it.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-plastic-dirty",
+          "when": {
+            "category": "plastic_rigid",
+            "condition": "dirty"
+          },
+          "route": "general_waste",
+          "note": "Unrinsable plastic contaminates the recyclables collection.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-electronics-working",
+          "when": {
+            "category": "e_waste",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken"
+            ]
+          },
+          "route": "donate",
+          "note": "Working electronics are collected by NGOs for refurbishment.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-bulky-working",
+          "when": {
+            "category": "bulky",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken"
+            ]
+          },
+          "route": "donate",
+          "note": "Furniture and appliances in working order can be rehomed.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        }
+      ],
+      "text_rules": [
+        {
+          "id": "hk-spoiled-food",
+          "when": {
+            "contains": [
+              "wilted",
+              "mouldy",
+              "moldy",
+              "rotten",
+              "spoiled",
+              "overripe",
+              "stale",
+              "시든",
+              "상한",
+              "곰팡이"
+            ]
+          },
+          "route": "compost",
+          "note": "Spoiled food is food waste where an estate food-waste bin exists; otherwise general waste. A rule rather than a guess: the classifier often hesitates on these words.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-film-bag",
+          "when": {
+            "contains": [
+              "bread bag",
+              "chip packet",
+              "crisp packet",
+              "produce bag",
+              "비닐봉지"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Clean film has no kerbside collection in Hong Kong: general waste unless a supermarket take-back accepts it.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-greasy-cardboard",
+          "when": {
+            "all_of_any": [
+              [
+                "pizza",
+                "피자"
+              ],
+              [
+                "greasy",
+                "oily",
+                "food-soaked",
+                "grease",
+                "기름",
+                "오염"
+              ]
+            ]
+          },
+          "route": "general_waste",
+          "note": "Hong Kong's paper mills reject greasy board; it goes to general waste.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-clean-pizza-box",
+          "when": {
+            "contains": [
+              "pizza",
+              "피자"
+            ],
+            "contains_not": [
+              "greasy",
+              "oily",
+              "food-soaked",
+              "grease",
+              "기름",
+              "오염"
+            ]
+          },
+          "route": "recycle_paper",
+          "note": "A clean pizza box is paper/cardboard; only oiled board is rejected.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-thermal-receipt",
+          "when": {
+            "contains": [
+              "receipt",
+              "thermal"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Thermal paper is coated and not recyclable.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-mirror",
+          "when": {
+            "contains": [
+              "mirror"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Mirrors are not container glass and are not accepted at bottle banks.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-ceramic",
+          "when": {
+            "contains": [
+              "ceramic",
+              "porcelain",
+              "mug",
+              "plate"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Ceramics go to landfill; they contaminate glass collection.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-foil",
+          "when": {
+            "contains": [
+              "foil",
+              "호일",
+              "은박지"
+            ]
+          },
+          "route": "recycle_metal",
+          "note": "Clean aluminium foil is collected with metals at GREEN@COMMUNITY stations and metal recyclers; ball it up so it is not blown away.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-styrofoam",
+          "when": {
+            "contains": [
+              "styrofoam",
+              "foam box",
+              "polystyrene"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Foam boxes are not accepted in the recyclables stream.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-medicine",
+          "when": {
+            "contains": [
+              "medicine",
+              "tablets",
+              "antibiotic",
+              "prescription"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Unused medicine goes back to a pharmacy or a GREEN station.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-cooking-oil",
+          "when": {
+            "contains": [
+              "cooking oil",
+              "frying oil",
+              "used oil"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Used cooking oil must not go down the drain; use a collection point.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-coffee-pod",
+          "when": {
+            "contains": [
+              "coffee pod",
+              "capsule",
+              "pod"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Pods are mixed material and go to general waste.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        },
+        {
+          "id": "hk-paint-empty",
+          "when": {
+            "contains": [
+              "paint",
+              "thinner",
+              "solvent",
+              "varnish"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Paint and solvents are household hazardous waste.",
+          "source_url": "https://www.wastereduction.gov.hk/en"
+        }
+      ],
+      "source_url": "https://www.wastereduction.gov.hk/en",
+      "source_note": "See docs/DATA_SOURCES.md for the programme page behind each assumption."
+    },
+    "eu_generic": {
+      "name": "Generic EU municipality",
+      "region_note": "Separate paper, glass, packaging (plastic + metal), bio-waste; deposit return schemes in many countries.",
+      "base_route": {
+        "battery": "hazardous_dropoff",
+        "e_waste": "ewaste_dropoff",
+        "textile": "textile_bank",
+        "glass": "recycle_glass",
+        "paper": "recycle_paper",
+        "cardboard": "recycle_paper",
+        "plastic_rigid": "recycle_containers",
+        "plastic_film": "recycle_soft_plastic",
+        "food_scraps": "compost",
+        "yard_waste": "yard_collection",
+        "hazardous": "hazardous_dropoff",
+        "bulky": "bulky_pickup",
+        "composite": "general_waste",
+        "residual": "general_waste",
+        "metal": "recycle_metal"
+      },
+      "where": {
+        "hazardous_dropoff": "Municipal recycling centre (Recyclinghof / déchèterie)",
+        "ewaste_dropoff": "Retailer take-back or municipal recycling centre",
+        "textile_bank": "Textile container on the street or charity shop",
+        "compost": "Bio-bin collected weekly",
+        "bulky_pickup": "Municipal bulky-waste collection, usually booked online",
+        "recycle_soft_plastic": "Supermarket front-of-store collection",
+        "recycle_glass": "Glass igloo, sorted by colour"
+      },
+      "condition_rules": [
+        {
+          "id": "eu-textile-like-new",
+          "when": {
+            "category": "textile",
+            "condition": "good"
+          },
+          "route": "donate",
+          "note": "Reuse beats recycling for wearable clothing.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-glass-broken",
+          "when": {
+            "category": "glass",
+            "condition": "broken"
+          },
+          "route": "general_waste",
+          "note": "Broken glass is a hazard and is not accepted at bottle banks.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-plastic-dirty",
+          "when": {
+            "category": "plastic_rigid",
+            "condition": "dirty"
+          },
+          "route": "general_waste",
+          "note": "Packaging must be empty and rinsed; otherwise it goes to residual waste.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-electronics-working",
+          "when": {
+            "category": "e_waste",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken"
+            ]
+          },
+          "route": "donate",
+          "note": "Working devices belong in reuse, not shredding.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-bulky-working",
+          "when": {
+            "category": "bulky",
+            "condition": "good",
+            "contains_not": [
+              "bulb",
+              "lamp",
+              "tube",
+              "battery",
+              "charger",
+              "cable",
+              "broken"
+            ]
+          },
+          "route": "donate",
+          "note": "Rehome working furniture and appliances first.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        }
+      ],
+      "text_rules": [
+        {
+          "id": "eu-spoiled-food",
+          "when": {
+            "contains": [
+              "wilted",
+              "mouldy",
+              "moldy",
+              "rotten",
+              "spoiled",
+              "overripe",
+              "stale",
+              "시든",
+              "상한",
+              "곰팡이"
+            ]
+          },
+          "route": "compost",
+          "note": "Spoiled food and garden kitchen waste belong in the bio-bin. A rule rather than a guess: the classifier often hesitates on these words.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-bio-residuals",
+          "when": {
+            "contains": [
+              "eggshell",
+              "egg shell",
+              "계란 껍질",
+              "달걀 껍질",
+              "bone",
+              "뼈",
+              "tea bag",
+              "teabag",
+              "티백",
+              "onion peel",
+              "양파 껍질"
+            ]
+          },
+          "route": "compost",
+          "note": "Eggshells, bones, tea bags and peel are accepted in most EU bio-waste schemes (national lists differ; this is the rule to edit for a stricter municipality).",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-film-bag",
+          "when": {
+            "contains": [
+              "bread bag",
+              "chip packet",
+              "crisp packet",
+              "produce bag",
+              "비닐봉지"
+            ]
+          },
+          "route": "recycle_soft_plastic",
+          "note": "Film bags go to the supermarket soft-plastic collection, never to bio-waste.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-greasy-cardboard",
+          "when": {
+            "all_of_any": [
+              [
+                "pizza",
+                "피자"
+              ],
+              [
+                "greasy",
+                "oily",
+                "food-soaked",
+                "grease",
+                "기름",
+                "오염"
+              ]
+            ]
+          },
+          "route": "compost",
+          "note": "Greasy board can go to bio-waste where the municipality accepts it; never to paper.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-clean-pizza-box",
+          "when": {
+            "contains": [
+              "pizza",
+              "피자"
+            ],
+            "contains_not": [
+              "greasy",
+              "oily",
+              "food-soaked",
+              "grease",
+              "기름",
+              "오염"
+            ]
+          },
+          "route": "recycle_paper",
+          "note": "A clean pizza box is paper/cardboard; only oiled board is rejected.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-thermal-receipt",
+          "when": {
+            "contains": [
+              "receipt",
+              "thermal"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Thermal receipts are coated and not recyclable.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-mirror",
+          "when": {
+            "contains": [
+              "mirror"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Mirrors are not packaging glass.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-ceramic",
+          "when": {
+            "contains": [
+              "ceramic",
+              "porcelain",
+              "mug",
+              "plate"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Ceramics belong in residual waste.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-foil",
+          "when": {
+            "contains": [
+              "foil",
+              "호일",
+              "은박지"
+            ]
+          },
+          "route": "recycle_metal",
+          "note": "Clean aluminium foil goes with metal/packaging collection in most EU municipalities; food-soiled foil goes to residual waste.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-styrofoam",
+          "when": {
+            "contains": [
+              "styrofoam",
+              "foam box",
+              "polystyrene"
+            ]
+          },
+          "route": "general_waste",
+          "note": "EPS foam is not collected in most municipal schemes.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-medicine",
+          "when": {
+            "contains": [
+              "medicine",
+              "tablets",
+              "antibiotic",
+              "prescription"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Return medicines to a pharmacy.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-cooking-oil",
+          "when": {
+            "contains": [
+              "cooking oil",
+              "frying oil",
+              "used oil"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Used cooking oil has a separate collection.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-coffee-pod",
+          "when": {
+            "contains": [
+              "coffee pod",
+              "capsule",
+              "pod"
+            ]
+          },
+          "route": "general_waste",
+          "note": "Pods go to residual waste unless the brand runs take-back.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        },
+        {
+          "id": "eu-paint-empty",
+          "when": {
+            "contains": [
+              "paint",
+              "thinner",
+              "solvent",
+              "varnish"
+            ]
+          },
+          "route": "hazardous_dropoff",
+          "note": "Paint and solvents go to the recycling centre.",
+          "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en"
+        }
+      ],
+      "source_url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en",
+      "source_note": "See docs/DATA_SOURCES.md for the programme page behind each assumption."
+    }
+  },
+  "clarifiers": {
+    "cup": {
+      "question": "What is the cup made of?",
+      "options": [
+        {
+          "label": "Paper/card with a plastic lining",
+          "category": "composite"
+        },
+        {
+          "label": "Reusable plastic",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Glass",
+          "category": "glass"
+        },
+        {
+          "label": "Ceramic",
+          "category": "composite"
+        }
+      ]
+    },
+    "bag": {
+      "question": "What kind of bag is it?",
+      "options": [
+        {
+          "label": "Thin plastic film",
+          "category": "plastic_film"
+        },
+        {
+          "label": "Paper",
+          "category": "paper"
+        },
+        {
+          "label": "Reusable cloth or fabric",
+          "category": "textile"
+        }
+      ]
+    },
+    "box": {
+      "question": "What is the box made of?",
+      "options": [
+        {
+          "label": "Corrugated cardboard",
+          "category": "cardboard"
+        },
+        {
+          "label": "Foam / polystyrene",
+          "category": "composite"
+        },
+        {
+          "label": "Wood",
+          "category": "bulky"
+        }
+      ]
+    },
+    "bottle": {
+      "question": "What kind of bottle is it?",
+      "options": [
+        {
+          "label": "Plastic (PET, HDPE)",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Glass",
+          "category": "glass"
+        },
+        {
+          "label": "Spray/pump with chemical contents",
+          "category": "hazardous"
+        }
+      ]
+    },
+    "container": {
+      "question": "What is the container made of?",
+      "options": [
+        {
+          "label": "Rigid plastic",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Glass",
+          "category": "glass"
+        },
+        {
+          "label": "Lined carton or mixed material",
+          "category": "composite"
+        },
+        {
+          "label": "Metal",
+          "category": "metal"
+        }
+      ]
+    },
+    "wrapper": {
+      "question": "What does the wrapper feel like?",
+      "options": [
+        {
+          "label": "Stretchy plastic film",
+          "category": "plastic_film"
+        },
+        {
+          "label": "Foil-lined or crunchy multilayer",
+          "category": "composite"
+        },
+        {
+          "label": "Paper",
+          "category": "paper"
+        }
+      ]
+    },
+    "jar": {
+      "question": "Is the jar glass or plastic?",
+      "options": [
+        {
+          "label": "Glass",
+          "category": "glass"
+        },
+        {
+          "label": "Plastic",
+          "category": "plastic_rigid"
+        }
+      ]
+    },
+    "bulb": {
+      "question": "Which kind of bulb is it?",
+      "options": [
+        {
+          "label": "LED or halogen",
+          "category": "e_waste"
+        },
+        {
+          "label": "CFL or fluorescent tube",
+          "category": "hazardous"
+        }
+      ]
+    },
+    "plate": {
+      "question": "What is the plate made of?",
+      "options": [
+        {
+          "label": "Ceramic or porcelain",
+          "category": "composite"
+        },
+        {
+          "label": "Paper or bagasse",
+          "category": "composite"
+        },
+        {
+          "label": "Reusable plastic",
+          "category": "plastic_rigid"
+        }
+      ]
+    },
+    "carton": {
+      "question": "Which kind of carton is it?",
+      "options": [
+        {
+          "label": "Drink carton with a plastic/foil lining",
+          "category": "composite"
+        },
+        {
+          "label": "Plain cardboard box",
+          "category": "cardboard"
+        }
+      ]
+    }
+  },
+  "version": "2026-12-03"
+}

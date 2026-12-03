@@ -1,0 +1,10 @@
+{
+  "name": "Repath",
+  "short_name": "Repath",
+  "description": "Route a household item to the right waste stream for your city.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ea",
+  "theme_color": "#14543c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

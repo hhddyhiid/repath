@@ -1,0 +1,25 @@
+{"ko": "택배 상자", "en": "cardboard delivery box", "accept": ["paper"], "note": "일반 골판지 상자 → 테이프 제거 후 종이류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "보냉 택배 상자", "en": "insulated foil-lined delivery box", "accept": ["general"], "note": "알루미늄박·비닐 안감 보냉 상자 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "신문지", "en": "newspaper", "accept": ["paper"], "note": "종이류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "다 쓴 공책", "en": "used school notebook", "accept": ["paper"], "note": "책자·노트 → 종이류(스프링 제거)", "source": "서울시 2025 표준 배출기준"}
+{"ko": "맥주병", "en": "beer bottle", "accept": ["glass"], "note": "유리병(공병 보증금 반납 가능)", "source": "서울시 2025 표준 배출기준"}
+{"ko": "빈 콜라캔", "en": "empty soda can", "accept": ["metal"], "note": "일반 캔류 → 내용물 제거 후 분리배출", "source": "서울시 2025 표준 배출기준"}
+{"ko": "알루미늄 호일", "en": "aluminum foil", "accept": ["general"], "note": "호일은 종량제봉투", "source": "서울시 2025 표준 배출기준"}
+{"ko": "플라스틱 장난감", "en": "plastic toy", "accept": ["general"], "note": "혼합재질 완구·문구류 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "칫솔", "en": "toothbrush", "accept": ["general"], "note": "칫솔 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "옛날 CD", "en": "old CD", "accept": ["general"], "note": "CD·DVD → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "건전지 들어간 장난감", "en": "toy with batteries inside", "accept": ["e_waste"], "note": "배터리 내장 완구 → 초소형 전자제품 배출함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "부러진 우산", "en": "broken umbrella", "accept": ["bulky"], "note": "우산 → 대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "과자 봉지", "en": "chip packet", "accept": ["plastic_film"], "note": "과자 비닐 → 비닐류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "양파망", "en": "onion net bag", "accept": ["plastic_film"], "note": "양파망 → 비닐류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "고무장갑", "en": "rubber gloves", "accept": ["general"], "note": "고무장갑 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깨끗한 헌옷", "en": "clean used clothes", "accept": ["textile", "donate"], "note": "깨끗한 헌옷 → 폐의류 수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "베개", "en": "old pillow", "accept": ["general"], "note": "베개 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "솜이불", "en": "cotton-filled duvet", "accept": ["bulky"], "note": "솜이불·쿠션 → 대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깨진 LED 전구", "en": "broken LED bulb", "accept": ["general"], "note": "깨진 LED조명 → 종량제(소량)", "source": "서울시 2025 표준 배출기준"}
+{"ko": "조개 껍데기", "en": "clam shells", "accept": ["general"], "note": "어패류 껍데기 → 음식물 아님", "source": "서울시 2025 표준 배출기준"}
+{"ko": "생선 뼈", "en": "fish bones", "accept": ["general"], "note": "생선뼈 → 음식물 아님", "source": "서울시 2025 표준 배출기준"}
+{"ko": "양파 껍질", "en": "onion peel", "accept": ["general"], "note": "양파 껍질·채소 뿌리 → 음식물 아님", "source": "서울시 2025 표준 배출기준"}
+{"ko": "쥬스팩", "en": "juice carton", "accept": ["carton"], "note": "종이팩 전용수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "투명 페트병", "en": "transparent PET bottle", "accept": ["plastic_rigid"], "note": "무색 PET병 → 라벨 제거 후 분리배출", "source": "서울시 2025 표준 배출기준"}
+{"ko": "샴푸 통", "en": "shampoo bottle", "accept": ["plastic_rigid"], "note": "합성수지 용기 → 분리배출", "source": "서울시 2025 표준 배출기준"}

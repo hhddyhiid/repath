@@ -1,0 +1,26 @@
+{"text": "the blue thing from the kitchen drawer", "label": null}
+{"text": "some plastic junk", "label": null}
+{"text": "the round white object", "label": null}
+{"text": "stuff from the garage", "label": null}
+{"text": "grandma's old china", "label": null}
+{"text": "that smelly thing under the sink", "label": null}
+{"text": "a mystery package that arrived", "label": null}
+{"text": "leftovers from the party", "label": null}
+{"text": "random bits from the junk drawer", "label": null}
+{"text": "the broken one", "label": null}
+{"text": "kids' craft leftovers", "label": null}
+{"text": "whatever is in this bag", "label": null}
+{"text": "old electronics stuff", "label": null}
+{"text": "a muddy thing from the garden", "label": null}
+{"text": "the packaging from yesterday", "label": null}
+{"text": "ziplock bag with old sauce inside", "label": "plastic_film"}
+{"text": "cracked phone screen protector", "label": "plastic_film"}
+{"text": "wilted lettuce from the fridge", "label": "food_scraps"}
+{"text": "empty tuna can with the lid inside", "label": "metal"}
+{"text": "moth-eaten wool cardigan", "label": "textile"}
+{"text": "dried-out marker pen", "label": "plastic_rigid"}
+{"text": "half-empty bottle of sunscreen", "label": "plastic_rigid"}
+{"text": "used coffee pod", "label": "composite"}
+{"text": "dead christmas fairy lights", "label": "e_waste"}
+{"text": "empty propane camping canister", "label": "hazardous"}
+{"text": "waterlogged paperback", "label": "paper"}

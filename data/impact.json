@@ -1,0 +1,205 @@
+{
+  "_basis": "Indicative factors assembled from published life-cycle ranges (EPA WARM-style material factors and national conversion-factor sets). They are order-of-magnitude estimates for communication, not a certified carbon calculator. Every factor is a range, and the UI shows the range, because a single decimal would claim a precision this model does not have. See docs/IMPACT_MODEL.md for the caveats.",
+  "categories": {
+    "battery": {
+      "kg_default": 0.025,
+      "kg_range": [
+        0.02,
+        0.06
+      ],
+      "co2e_per_kg": 4.5,
+      "co2e_low": 2.5,
+      "co2e_high": 7.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Order-of-magnitude engineering estimate, not a WARM table value; battery chemistry varies by a factor of three.",
+      "note": "Recovered lithium, nickel and cobalt replace virgin mining."
+    },
+    "e_waste": {
+      "kg_default": 0.35,
+      "kg_range": [
+        0.1,
+        1.5
+      ],
+      "co2e_per_kg": 5.0,
+      "co2e_low": 3.0,
+      "co2e_high": 7.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Precious-metal recovery dominates the saving; the range reflects device mix.",
+      "note": "Precious and critical metals recovered per tonne are far higher than in ore."
+    },
+    "textile": {
+      "kg_default": 0.5,
+      "kg_range": [
+        0.2,
+        1.2
+      ],
+      "co2e_per_kg": 2.3,
+      "co2e_low": 1.2,
+      "co2e_high": 4.0,
+      "source_url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting",
+      "source_note": "Reuse credit depends on what the garment displaces; the high end assumes a new cotton item.",
+      "note": "Reuse avoids new fibre production; recycling avoids incineration."
+    },
+    "glass": {
+      "kg_default": 0.4,
+      "kg_range": [
+        0.25,
+        0.8
+      ],
+      "co2e_per_kg": 0.6,
+      "co2e_low": 0.3,
+      "co2e_high": 1.2,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Cullet substitution ratio and furnace fuel decide where in the range a plant sits.",
+      "note": "Cullet lowers furnace temperature; the saving per kg is modest but volume is large."
+    },
+    "paper": {
+      "kg_default": 0.1,
+      "kg_range": [
+        0.02,
+        0.3
+      ],
+      "co2e_per_kg": 3.4,
+      "co2e_low": 2.0,
+      "co2e_high": 5.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "WARM-style recycling credit for mixed paper, converted to per-kg.",
+      "note": "Avoided logging and pulping, plus avoided landfill methane."
+    },
+    "cardboard": {
+      "kg_default": 0.2,
+      "kg_range": [
+        0.12,
+        0.3
+      ],
+      "co2e_per_kg": 3.1,
+      "co2e_low": 1.7,
+      "co2e_high": 4.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "A flattened pizza box is 0.12–0.3 kg; the default is a medium box, not a pallet carton.",
+      "note": "Recycled fibre displaces virgin kraft pulp."
+    },
+    "plastic_rigid": {
+      "kg_default": 0.05,
+      "kg_range": [
+        0.02,
+        0.15
+      ],
+      "co2e_per_kg": 1.9,
+      "co2e_low": 1.0,
+      "co2e_high": 3.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "PET and HDPE are the common case; the range covers mixed rigids.",
+      "note": "Recycled PET/HDPE displaces virgin polymer."
+    },
+    "plastic_film": {
+      "kg_default": 0.02,
+      "kg_range": [
+        0.01,
+        0.08
+      ],
+      "co2e_per_kg": 1.0,
+      "co2e_low": 0.4,
+      "co2e_high": 2.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Low-value stream with a wide range because collection is the hard part.",
+      "note": "Lower-value stream, but it otherwise jams sorting lines and is burned."
+    },
+    "food_scraps": {
+      "kg_default": 0.25,
+      "kg_range": [
+        0.1,
+        1.0
+      ],
+      "co2e_per_kg": 0.55,
+      "co2e_low": 0.3,
+      "co2e_high": 1.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Avoided methane is highly sensitive to landfill capture rate.",
+      "note": "Avoided methane from anaerobic decay in landfill."
+    },
+    "yard_waste": {
+      "kg_default": 2.0,
+      "kg_range": [
+        0.5,
+        8.0
+      ],
+      "co2e_per_kg": 0.45,
+      "co2e_low": 0.2,
+      "co2e_high": 0.8,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Composting credit per kg of green waste.",
+      "note": "Composting returns carbon to soil."
+    },
+    "hazardous": {
+      "kg_default": 0.5,
+      "kg_range": [
+        0.05,
+        2.0
+      ],
+      "co2e_per_kg": 1.5,
+      "co2e_low": 0.5,
+      "co2e_high": 3.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "The benefit is mostly avoided contamination, so this factor is the weakest in the table and labelled as such.",
+      "note": "Benefit is mostly avoided contamination of other streams and water."
+    },
+    "bulky": {
+      "kg_default": 12.0,
+      "kg_range": [
+        5.0,
+        40.0
+      ],
+      "co2e_per_kg": 3.0,
+      "co2e_low": 1.5,
+      "co2e_high": 5.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "A sofa-sized item, not an empty room: reuse avoids a whole new product.",
+      "note": "Reuse of furniture and appliances avoids a full new product."
+    },
+    "composite": {
+      "kg_default": 0.04,
+      "kg_range": [
+        0.01,
+        0.2
+      ],
+      "co2e_per_kg": 0.7,
+      "co2e_low": 0.3,
+      "co2e_high": 1.5,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Mixed material is rarely recyclable; the number is mostly avoided contamination.",
+      "note": "Mixed material is rarely recyclable; correct routing mainly avoids contamination."
+    },
+    "metal": {
+      "kg_default": 0.03,
+      "kg_range": [
+        0.015,
+        0.2
+      ],
+      "co2e_per_kg": 8.5,
+      "co2e_low": 6.0,
+      "co2e_high": 12.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Aluminium sits at the top of the range, steel at the bottom.",
+      "note": "Aluminium and steel recycling are the highest-value common streams."
+    },
+    "residual": {
+      "kg_default": 0.05,
+      "kg_range": [
+        0.01,
+        0.3
+      ],
+      "co2e_per_kg": 0.0,
+      "co2e_low": 0.0,
+      "co2e_high": 0.0,
+      "source_url": "https://www.epa.gov/warm",
+      "source_note": "Not recyclable: there is no diversion credit, so the factor is zero by construction; the entry exists so the mass is still counted.",
+      "note": "Seoul sends these to the volume-rate bag; correct sorting here avoids contaminating another stream."
+    }
+  },
+  "reuse_multiplier": 1.2,
+  "reuse_routes": [
+    "reuse_repair",
+    "donate"
+  ]
+}

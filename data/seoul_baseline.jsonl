@@ -1,0 +1,25 @@
+{"ko": "기름 묻은 피자박스", "en": "greasy pizza box", "accept": ["general"], "note": "오염된 피자박스는 종량제봉투", "source": "부산북구 분리배출 품목 길잡이 / 인천미추홀구 요령"}
+{"ko": "깨끗한 피자박스", "en": "clean pizza box", "accept": ["paper"], "note": "피자박스는 종이류(재활용)", "source": "부산북구 분리배출 품목 길잡이"}
+{"ko": "우유팩", "en": "milk carton", "accept": ["carton"], "gap": true, "note": "종이팩 전용수거함 — 현재 모델에 스트림 없음", "source": "서울시 2025 표준 배출기준"}
+{"ko": "소주병", "en": "soju bottle", "accept": ["glass"], "note": "유리병 재활용(공병 보증금 별도)", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깨진 유리컵", "en": "broken glass cup", "accept": ["general"], "note": "깨진 유리는 종량제(신문지 포장)", "source": "서울시 2025 표준 배출기준"}
+{"ko": "건전지", "en": "dead AA batteries", "accept": ["hazardous"], "note": "폐건전지 전용수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "페트병", "en": "PET bottle", "accept": ["plastic_rigid"], "note": "플라스틱류 분리배출", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깨끗한 스티로폼 상자", "en": "clean styrofoam box", "accept": ["styrofoam"], "gap": true, "note": "깨끗한 스티로폼은 라벨 제거 후 분리배출 — 현재 모델은 종량제로 보냄", "source": "서울시 2025 표준 배출기준"}
+{"ko": "음식물 묻은 스티로폼", "en": "food-stained styrofoam container", "accept": ["general"], "note": "음식물 묻은 스티로폼은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "형광등", "en": "fluorescent tube", "accept": ["hazardous"], "note": "폐형광등 전용수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "폐의약품", "en": "expired medicine", "accept": ["hazardous"], "note": "약국/보건소 폐의약품 수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "입을 수 있는 옷", "en": "wearable old clothes", "accept": ["donate", "textile"], "note": "의류수거함/기부", "source": "서울시 2025 표준 배출기준"}
+{"ko": "이불", "en": "old duvet", "accept": ["bulky", "general"], "note": "침구류는 조례에 따라 종량제/대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "전자레인지", "en": "broken microwave", "accept": ["e_waste", "bulky"], "note": "폐가전 무상수거 또는 대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깨진 도자기", "en": "broken ceramic plate", "accept": ["general"], "note": "도자기는 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "커피 캡슐", "en": "used coffee pod", "accept": ["general"], "note": "혼합재질 캡슐은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "종이컵", "en": "used paper cup", "accept": ["general"], "note": "코팅 종이컵은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "카드 영수증", "en": "thermal receipt", "accept": ["general"], "note": "감열지 영수증은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "비닐봉지", "en": "plastic bag", "accept": ["plastic_film"], "note": "비닐류 분리배출", "source": "서울시 2025 표준 배출기준"}
+{"ko": "랩", "en": "cling film", "accept": ["general"], "note": "랩은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "계란 껍질", "en": "eggshells", "accept": ["general"], "note": "알 껍데기는 음식물쓰레기 아님", "source": "강서구 음식물쓰레기 분리배출 요령"}
+{"ko": "김치", "en": "leftover kimchi", "accept": ["food"], "note": "음식물쓰레기", "source": "강서구 음식물쓰레기 분리배출 요령"}
+{"ko": "나무젓가락", "en": "wooden chopsticks", "accept": ["general"], "note": "일회용 나무젓가락은 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "플라스틱 옷걸이", "en": "plastic hanger", "accept": ["general"], "note": "옷걸이는 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "에어캡", "en": "bubble wrap", "accept": ["plastic_film"], "note": "뽁뽁이는 펴서 비닐류", "source": "서울시 2025 표준 배출기준"}

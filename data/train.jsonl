@@ -1,0 +1,566 @@
+{"text": "AA battery", "label": "battery"}
+{"text": "AAA batteries from a remote", "label": "battery"}
+{"text": "rechargeable lithium ion battery", "label": "battery"}
+{"text": "swollen phone battery", "label": "battery"}
+{"text": "power bank", "label": "battery"}
+{"text": "button cell watch battery", "label": "battery"}
+{"text": "9V battery", "label": "battery"}
+{"text": "car battery", "label": "battery"}
+{"text": "laptop battery pack", "label": "battery"}
+{"text": "vape battery", "label": "battery"}
+{"text": "coin cell battery CR2032", "label": "battery"}
+{"text": "hearing aid battery", "label": "battery"}
+{"text": "drone lipo battery", "label": "battery"}
+{"text": "alkaline batteries", "label": "battery"}
+{"text": "battery from a wireless mouse", "label": "battery"}
+{"text": "cordless drill battery", "label": "battery"}
+{"text": "electric toothbrush battery", "label": "battery"}
+{"text": "scooter battery", "label": "battery"}
+{"text": "UPS backup battery", "label": "battery"}
+{"text": "vacuum cleaner battery pack", "label": "battery"}
+{"text": "dead batteries", "label": "battery"}
+{"text": "old smartphone", "label": "e_waste"}
+{"text": "broken headphones", "label": "e_waste"}
+{"text": "USB cable", "label": "e_waste"}
+{"text": "laptop charger", "label": "e_waste"}
+{"text": "old microwave oven", "label": "e_waste"}
+{"text": "home printer", "label": "e_waste"}
+{"text": "mechanical keyboard", "label": "e_waste"}
+{"text": "computer mouse", "label": "e_waste"}
+{"text": "flat screen TV", "label": "e_waste"}
+{"text": "tablet with cracked screen", "label": "e_waste"}
+{"text": "wired earbuds", "label": "e_waste"}
+{"text": "power adapter", "label": "e_waste"}
+{"text": "wifi router", "label": "e_waste"}
+{"text": "game console", "label": "e_waste"}
+{"text": "digital camera", "label": "e_waste"}
+{"text": "external hard drive", "label": "e_waste"}
+{"text": "computer monitor", "label": "e_waste"}
+{"text": "electric kettle", "label": "e_waste"}
+{"text": "desk lamp", "label": "e_waste"}
+{"text": "smart watch", "label": "e_waste"}
+{"text": "electric fan", "label": "e_waste"}
+{"text": "torn t-shirt", "label": "textile"}
+{"text": "old jeans", "label": "textile"}
+{"text": "worn sneakers", "label": "textile"}
+{"text": "wool sweater with holes", "label": "textile"}
+{"text": "bed sheets", "label": "textile"}
+{"text": "curtains", "label": "textile"}
+{"text": "cotton socks", "label": "textile"}
+{"text": "leather jacket", "label": "textile"}
+{"text": "old backpack", "label": "textile"}
+{"text": "bath towel", "label": "textile"}
+{"text": "puffer jacket", "label": "textile"}
+{"text": "school uniform", "label": "textile"}
+{"text": "summer dress", "label": "textile"}
+{"text": "swimsuit", "label": "textile"}
+{"text": "beanie hat", "label": "textile"}
+{"text": "wool scarf", "label": "textile"}
+{"text": "shoes with worn soles", "label": "textile"}
+{"text": "flat pillow", "label": "textile"}
+{"text": "duvet", "label": "textile"}
+{"text": "fabric scraps", "label": "textile"}
+{"text": "wine bottle", "label": "glass"}
+{"text": "glass jar", "label": "glass"}
+{"text": "broken drinking glass", "label": "glass"}
+{"text": "glass food container", "label": "glass"}
+{"text": "pickle jar", "label": "glass"}
+{"text": "perfume bottle", "label": "glass"}
+{"text": "glass vase", "label": "glass"}
+{"text": "jam jar", "label": "glass"}
+{"text": "soju bottle", "label": "glass"}
+{"text": "sauce bottle", "label": "glass"}
+{"text": "baby food jar", "label": "glass"}
+{"text": "window pane glass", "label": "glass"}
+{"text": "empty medicine bottle made of glass", "label": "glass"}
+{"text": "office paper", "label": "paper"}
+{"text": "magazines", "label": "paper"}
+{"text": "phone book", "label": "paper"}
+{"text": "paperback books", "label": "paper"}
+{"text": "envelopes", "label": "paper"}
+{"text": "junk mail", "label": "paper"}
+{"text": "notebook", "label": "paper"}
+{"text": "shredded paper", "label": "paper"}
+{"text": "wrapping paper", "label": "paper"}
+{"text": "paper bag", "label": "paper"}
+{"text": "sticky notes", "label": "paper"}
+{"text": "product catalog", "label": "paper"}
+{"text": "printed handouts", "label": "paper"}
+{"text": "shipping box", "label": "cardboard"}
+{"text": "cardboard box", "label": "cardboard"}
+{"text": "cereal box", "label": "cardboard"}
+{"text": "pizza box", "label": "cardboard"}
+{"text": "moving boxes", "label": "cardboard"}
+{"text": "toilet paper roll", "label": "cardboard"}
+{"text": "egg carton", "label": "cardboard"}
+{"text": "corrugated cardboard", "label": "cardboard"}
+{"text": "amazon delivery box", "label": "cardboard"}
+{"text": "shoe box", "label": "cardboard"}
+{"text": "cardboard packaging", "label": "cardboard"}
+{"text": "frozen pizza box", "label": "cardboard"}
+{"text": "PET water bottle", "label": "plastic_rigid"}
+{"text": "detergent bottle", "label": "plastic_rigid"}
+{"text": "yogurt tub", "label": "plastic_rigid"}
+{"text": "plastic food container", "label": "plastic_rigid"}
+{"text": "plastic takeout container", "label": "plastic_rigid"}
+{"text": "milk jug", "label": "plastic_rigid"}
+{"text": "soda bottle", "label": "plastic_rigid"}
+{"text": "plastic cup", "label": "plastic_rigid"}
+{"text": "plant pot", "label": "plastic_rigid"}
+{"text": "plastic bucket", "label": "plastic_rigid"}
+{"text": "laundry basket", "label": "plastic_rigid"}
+{"text": "CD case", "label": "residual"}
+{"text": "plastic hanger", "label": "residual"}
+{"text": "bleach bottle", "label": "plastic_rigid"}
+{"text": "cooking oil bottle", "label": "plastic_rigid"}
+{"text": "plastic lid", "label": "plastic_rigid"}
+{"text": "tupperware container", "label": "plastic_rigid"}
+{"text": "plastic grocery bag", "label": "plastic_film"}
+{"text": "bread bag", "label": "plastic_film"}
+{"text": "bubble wrap", "label": "plastic_film"}
+{"text": "cling film", "label": "residual"}
+{"text": "ziplock bag", "label": "plastic_film"}
+{"text": "shrink wrap", "label": "plastic_film"}
+{"text": "newspaper sleeve", "label": "plastic_film"}
+{"text": "plastic mailer", "label": "plastic_film"}
+{"text": "six pack rings", "label": "plastic_film"}
+{"text": "frozen food bag", "label": "plastic_film"}
+{"text": "produce bag", "label": "plastic_film"}
+{"text": "dry cleaning bag", "label": "plastic_film"}
+{"text": "stretch wrap", "label": "plastic_film"}
+{"text": "plastic film from a parcel", "label": "plastic_film"}
+{"text": "banana peel", "label": "food_scraps"}
+{"text": "apple core", "label": "food_scraps"}
+{"text": "coffee grounds", "label": "food_scraps"}
+{"text": "leftover rice", "label": "food_scraps"}
+{"text": "egg shells", "label": "residual"}
+{"text": "vegetable trimmings", "label": "food_scraps"}
+{"text": "spoiled fruit", "label": "food_scraps"}
+{"text": "stale bread crust", "label": "food_scraps"}
+{"text": "used tea bags", "label": "residual"}
+{"text": "moldy cheese", "label": "food_scraps"}
+{"text": "orange peels", "label": "residual"}
+{"text": "corn cob", "label": "food_scraps"}
+{"text": "pasta leftovers", "label": "food_scraps"}
+{"text": "chicken bones", "label": "residual"}
+{"text": "grass clippings", "label": "yard_waste"}
+{"text": "fallen leaves", "label": "yard_waste"}
+{"text": "tree branches", "label": "yard_waste"}
+{"text": "hedge trimmings", "label": "yard_waste"}
+{"text": "dead houseplant", "label": "yard_waste"}
+{"text": "cut flowers", "label": "yard_waste"}
+{"text": "weeds", "label": "yard_waste"}
+{"text": "pine needles", "label": "yard_waste"}
+{"text": "wood chips", "label": "yard_waste"}
+{"text": "small logs", "label": "yard_waste"}
+{"text": "palm fronds", "label": "yard_waste"}
+{"text": "soil from a repotted plant", "label": "yard_waste"}
+{"text": "paint can", "label": "hazardous"}
+{"text": "paint thinner", "label": "hazardous"}
+{"text": "used motor oil", "label": "hazardous"}
+{"text": "fluorescent tube", "label": "hazardous"}
+{"text": "CFL light bulb", "label": "hazardous"}
+{"text": "pesticide bottle", "label": "hazardous"}
+{"text": "aerosol can", "label": "hazardous"}
+{"text": "expired medicine", "label": "hazardous"}
+{"text": "nail polish", "label": "hazardous"}
+{"text": "nail polish remover", "label": "hazardous"}
+{"text": "drain cleaner", "label": "hazardous"}
+{"text": "pool chlorine tablets", "label": "hazardous"}
+{"text": "mercury thermometer", "label": "hazardous"}
+{"text": "lighter fluid", "label": "hazardous"}
+{"text": "spray paint", "label": "hazardous"}
+{"text": "photographic chemicals", "label": "hazardous"}
+{"text": "old sofa", "label": "bulky"}
+{"text": "mattress", "label": "bulky"}
+{"text": "refrigerator", "label": "bulky"}
+{"text": "washing machine", "label": "bulky"}
+{"text": "wooden dining table", "label": "bulky"}
+{"text": "old bicycle", "label": "bulky"}
+{"text": "armchair", "label": "bulky"}
+{"text": "wardrobe", "label": "bulky"}
+{"text": "rolled carpet", "label": "bulky"}
+{"text": "air conditioner unit", "label": "bulky"}
+{"text": "dishwasher", "label": "bulky"}
+{"text": "bookshelf", "label": "bulky"}
+{"text": "dining chairs", "label": "bulky"}
+{"text": "treadmill", "label": "bulky"}
+{"text": "water heater", "label": "bulky"}
+{"text": "coffee cup with a plastic lid", "label": "composite"}
+{"text": "tetra pak juice carton", "label": "paper"}
+{"text": "chip bag", "label": "plastic_film"}
+{"text": "instant noodle cup", "label": "composite"}
+{"text": "padded envelope", "label": "composite"}
+{"text": "blister pack", "label": "composite"}
+{"text": "toothpaste tube", "label": "composite"}
+{"text": "wet wipes", "label": "composite"}
+{"text": "disposable diaper", "label": "composite"}
+{"text": "cigarette butt", "label": "composite"}
+{"text": "used face mask", "label": "composite"}
+{"text": "granola bar wrapper", "label": "composite"}
+{"text": "paper plate with food grease", "label": "composite"}
+{"text": "styrofoam takeout box", "label": "composite"}
+{"text": "thermal store receipt", "label": "composite"}
+{"text": "broken ceramic plate", "label": "residual"}
+{"text": "chipped ceramic mug", "label": "composite"}
+{"text": "mirror with silver backing", "label": "composite"}
+{"text": "aluminum can", "label": "metal"}
+{"text": "soda can", "label": "metal"}
+{"text": "tin can", "label": "metal"}
+{"text": "steel food can", "label": "metal"}
+{"text": "scrap metal", "label": "metal"}
+{"text": "metal bottle cap", "label": "metal"}
+{"text": "wire hanger", "label": "residual"}
+{"text": "copper wire", "label": "metal"}
+{"text": "brass fittings", "label": "metal"}
+{"text": "metal cooking pot", "label": "metal"}
+{"text": "frying pan", "label": "metal"}
+{"text": "steel cutlery", "label": "metal"}
+{"text": "canned food tin", "label": "metal"}
+{"text": "empty tuna can", "label": "metal"}
+{"text": "spent alkaline batteries", "label": "battery"}
+{"text": "battery pack from a robot vacuum", "label": "battery"}
+{"text": "disposable lithium coin batteries", "label": "battery"}
+{"text": "e-bike battery", "label": "battery"}
+{"text": "old mobile phone battery", "label": "battery"}
+{"text": "bluetooth speaker", "label": "e_waste"}
+{"text": "LED bulb", "label": "e_waste"}
+{"text": "smoke detector", "label": "e_waste"}
+{"text": "electric toothbrush handle", "label": "e_waste"}
+{"text": "old radio", "label": "e_waste"}
+{"text": "hair dryer", "label": "e_waste"}
+{"text": "games controller", "label": "e_waste"}
+{"text": "table fan motor", "label": "e_waste"}
+{"text": "computer tower", "label": "e_waste"}
+{"text": "stained hoodie", "label": "textile"}
+{"text": "linen tablecloth", "label": "textile"}
+{"text": "kids rain boots", "label": "textile"}
+{"text": "worn carpet rug", "label": "textile"}
+{"text": "old leather belt", "label": "textile"}
+{"text": "mismatched gloves", "label": "textile"}
+{"text": "faded t-shirts", "label": "textile"}
+{"text": "baby onesie", "label": "textile"}
+{"text": "broken coffee mug", "label": "composite"}
+{"text": "hardback novel", "label": "paper"}
+{"text": "unwanted flyers", "label": "paper"}
+{"text": "old phone directory", "label": "paper"}
+{"text": "used exercise book", "label": "paper"}
+{"text": "loose printed pages", "label": "paper"}
+{"text": "empty envelope stack", "label": "paper"}
+{"text": "old newspaper bundle", "label": "paper"}
+{"text": "paper brochures", "label": "paper"}
+{"text": "flattened moving cartons", "label": "cardboard"}
+{"text": "empty appliance box", "label": "cardboard"}
+{"text": "cardboard tube from a roll", "label": "cardboard"}
+{"text": "shipping cartons", "label": "cardboard"}
+{"text": "old plastic storage box", "label": "plastic_rigid"}
+{"text": "empty yoghurt pot", "label": "plastic_rigid"}
+{"text": "plastic drinks bottle", "label": "plastic_rigid"}
+{"text": "empty cleaning spray bottle", "label": "plastic_rigid"}
+{"text": "plastic coat hangers", "label": "residual"}
+{"text": "empty milk bottle", "label": "plastic_rigid"}
+{"text": "plastic plant tray", "label": "plastic_rigid"}
+{"text": "coffee pod capsule", "label": "composite"}
+{"text": "foil-lined coffee bag", "label": "composite"}
+{"text": "cup noodle container", "label": "composite"}
+{"text": "plastic mailer envelope", "label": "plastic_film"}
+{"text": "cling film from a sandwich", "label": "residual"}
+{"text": "vacuum sealer bag", "label": "plastic_film"}
+{"text": "shrink wrap from a pallet", "label": "plastic_film"}
+{"text": "plastic carrier bag", "label": "plastic_film"}
+{"text": "coffee filter with grounds", "label": "food_scraps"}
+{"text": "leftover sandwich", "label": "food_scraps"}
+{"text": "pea pods", "label": "food_scraps"}
+{"text": "melon rind", "label": "food_scraps"}
+{"text": "bones and fat trimmings", "label": "residual"}
+{"text": "pruned rose bushes", "label": "yard_waste"}
+{"text": "fresh grass cuttings", "label": "yard_waste"}
+{"text": "dead potted fern", "label": "yard_waste"}
+{"text": "bag of raked leaves", "label": "yard_waste"}
+{"text": "old car battery acid container", "label": "hazardous"}
+{"text": "bug spray can", "label": "hazardous"}
+{"text": "rat poison", "label": "hazardous"}
+{"text": "brake fluid", "label": "hazardous"}
+{"text": "antifreeze", "label": "hazardous"}
+{"text": "old three-seater couch", "label": "bulky"}
+{"text": "broken chest freezer", "label": "bulky"}
+{"text": "wooden desk", "label": "bulky"}
+{"text": "static exercise bike", "label": "bulky"}
+{"text": "old wardrobe", "label": "bulky"}
+{"text": "bed frame", "label": "bulky"}
+{"text": "dining table and chairs", "label": "bulky"}
+{"text": "upright piano", "label": "bulky"}
+{"text": "tinfoil from a baked potato", "label": "residual"}
+{"text": "old stainless steel wok", "label": "metal"}
+{"text": "steel beer keg", "label": "metal"}
+{"text": "broken bicycle frame", "label": "metal"}
+{"text": "metal coat hanger", "label": "residual"}
+{"text": "cast iron pan", "label": "metal"}
+{"text": "폐건전지", "label": "battery"}
+{"text": "AA 건전지", "label": "battery"}
+{"text": "리모컨에서 나온 다 쓴 건전지", "label": "battery"}
+{"text": "보조배터리", "label": "battery"}
+{"text": "노트북 배터리", "label": "battery"}
+{"text": "손목시계 수은전지", "label": "battery"}
+{"text": "스마트폰", "label": "e_waste"}
+{"text": "고장난 전자레인지", "label": "e_waste"}
+{"text": "노트북", "label": "e_waste"}
+{"text": "휴대폰 충전기", "label": "e_waste"}
+{"text": "이어폰", "label": "e_waste"}
+{"text": "선풍기", "label": "e_waste"}
+{"text": "전기포트", "label": "e_waste"}
+{"text": "헤어드라이어", "label": "e_waste"}
+{"text": "낡은 옷", "label": "textile"}
+{"text": "입을 수 있는 옷", "label": "textile"}
+{"text": "운동화", "label": "textile"}
+{"text": "청바지", "label": "textile"}
+{"text": "오래된 수건", "label": "textile"}
+{"text": "겨울 코트", "label": "textile"}
+{"text": "소주병", "label": "glass"}
+{"text": "유리컵", "label": "glass"}
+{"text": "잼 병", "label": "glass"}
+{"text": "깨진 유리컵", "label": "glass"}
+{"text": "책", "label": "paper"}
+{"text": "전단지", "label": "paper"}
+{"text": "공책", "label": "paper"}
+{"text": "피자박스", "label": "cardboard"}
+{"text": "골판지 상자", "label": "cardboard"}
+{"text": "깨끗한 피자박스", "label": "cardboard"}
+{"text": "기름 묻은 피자박스", "label": "cardboard"}
+{"text": "우유팩", "label": "cardboard"}
+{"text": "페트병", "label": "plastic_rigid"}
+{"text": "샴푸통", "label": "plastic_rigid"}
+{"text": "요구르트 병", "label": "plastic_rigid"}
+{"text": "플라스틱 통", "label": "plastic_rigid"}
+{"text": "비닐봉지", "label": "plastic_film"}
+{"text": "에어캡", "label": "plastic_film"}
+{"text": "뽁뽁이", "label": "plastic_film"}
+{"text": "김치", "label": "food_scraps"}
+{"text": "바나나 껍질", "label": "food_scraps"}
+{"text": "남은 밥", "label": "food_scraps"}
+{"text": "사과 껍데기", "label": "food_scraps"}
+{"text": "상한 음식", "label": "food_scraps"}
+{"text": "폐의약품", "label": "hazardous"}
+{"text": "형광등", "label": "hazardous"}
+{"text": "살충제", "label": "hazardous"}
+{"text": "폐식용유", "label": "hazardous"}
+{"text": "먹다 남은 약", "label": "hazardous"}
+{"text": "소파", "label": "bulky"}
+{"text": "매트리스", "label": "bulky"}
+{"text": "장롱", "label": "bulky"}
+{"text": "냉장고", "label": "bulky"}
+{"text": "식탁", "label": "bulky"}
+{"text": "종이컵", "label": "composite"}
+{"text": "커피 캡슐", "label": "composite"}
+{"text": "영수증", "label": "composite"}
+{"text": "깨진 도자기", "label": "composite"}
+{"text": "도자기 그릇", "label": "composite"}
+{"text": "참치캔", "label": "metal"}
+{"text": "철제 프라이팬", "label": "metal"}
+{"text": "맥주 캔", "label": "metal"}
+{"text": "나무젓가락", "label": "composite"}
+{"text": "이불", "label": "textile"}
+{"text": "랩", "label": "plastic_film"}
+{"text": "음식물 묻은 스티로폼", "label": "plastic_rigid"}
+{"text": "깨끗한 스티로폼", "label": "plastic_rigid"}
+{"text": "플라스틱 옷걸이", "label": "plastic_rigid"}
+{"text": "계란 껍질", "label": "food_scraps"}
+{"text": "카드 영수증", "label": "composite"}
+{"text": "입을 수 있는 옷", "label": "textile"}
+{"text": "moving box", "label": "cardboard"}
+{"text": "shipping carton", "label": "cardboard"}
+{"text": "flattened cardboard box", "label": "cardboard"}
+{"text": "empty cardboard box", "label": "cardboard"}
+{"text": "clean cardboard pizza box", "label": "cardboard"}
+{"text": "empty beer bottle", "label": "glass"}
+{"text": "glass jam jar", "label": "glass"}
+{"text": "glass soda bottle", "label": "glass"}
+{"text": "empty soju bottle", "label": "glass"}
+{"text": "wine bottle with cork", "label": "glass"}
+{"text": "tuna can", "label": "metal"}
+{"text": "steel cooking pot", "label": "metal"}
+{"text": "rusty frying pan", "label": "metal"}
+{"text": "empty soup can", "label": "metal"}
+{"text": "plastic plant pot", "label": "plastic_rigid"}
+{"text": "plastic lunch box", "label": "plastic_rigid"}
+{"text": "empty water bottle", "label": "plastic_rigid"}
+{"text": "yogurt drink bottle", "label": "plastic_rigid"}
+{"text": "plastic storage container", "label": "plastic_rigid"}
+{"text": "ramen wrapper", "label": "plastic_film"}
+{"text": "parcel plastic mailer", "label": "plastic_film"}
+{"text": "apple peel", "label": "food_scraps"}
+{"text": "watermelon rind", "label": "food_scraps"}
+{"text": "rotten vegetables", "label": "food_scraps"}
+{"text": "leftover side dishes", "label": "food_scraps"}
+{"text": "garden soil", "label": "yard_waste"}
+{"text": "pine cones", "label": "yard_waste"}
+{"text": "lithium battery", "label": "battery"}
+{"text": "rechargeable battery", "label": "battery"}
+{"text": "old laptop", "label": "e_waste"}
+{"text": "rice cooker", "label": "e_waste"}
+{"text": "phone charger", "label": "e_waste"}
+{"text": "old t-shirt", "label": "textile"}
+{"text": "worn jeans", "label": "textile"}
+{"text": "wool sweater", "label": "textile"}
+{"text": "old curtains", "label": "textile"}
+{"text": "baby stroller", "label": "bulky"}
+{"text": "suitcase with wheels", "label": "bulky"}
+{"text": "plastic toy car", "label": "residual"}
+{"text": "egg shells from breakfast", "label": "residual"}
+{"text": "ballpoint pen", "label": "residual"}
+{"text": "plastic coat hanger", "label": "residual"}
+{"text": "parchment paper", "label": "residual"}
+{"text": "신문", "label": "paper"}
+{"text": "노트", "label": "paper"}
+{"text": "문제집", "label": "paper"}
+{"text": "종이 쇼핑백", "label": "paper"}
+{"text": "벽에 붙였던 달력", "label": "paper"}
+{"text": "A4 용지 뭉치", "label": "paper"}
+{"text": "두유팩", "label": "paper"}
+{"text": "주스팩", "label": "paper"}
+{"text": "종이팩", "label": "paper"}
+{"text": "이삿짐 상자", "label": "cardboard"}
+{"text": "종이 박스", "label": "cardboard"}
+{"text": "포장 상자", "label": "cardboard"}
+{"text": "유리병", "label": "glass"}
+{"text": "와인병", "label": "glass"}
+{"text": "잼병", "label": "glass"}
+{"text": "음료수병", "label": "glass"}
+{"text": "음료수캔", "label": "metal"}
+{"text": "맥주캔", "label": "metal"}
+{"text": "통조림 캔", "label": "metal"}
+{"text": "스프캔", "label": "metal"}
+{"text": "철제 냄비", "label": "metal"}
+{"text": "프라이팬", "label": "metal"}
+{"text": "숟가락", "label": "metal"}
+{"text": "세제 통", "label": "plastic_rigid"}
+{"text": "물병", "label": "plastic_rigid"}
+{"text": "요구르트병", "label": "plastic_rigid"}
+{"text": "화분", "label": "plastic_rigid"}
+{"text": "빨래 바구니", "label": "plastic_rigid"}
+{"text": "밀폐용기", "label": "plastic_rigid"}
+{"text": "도시락통", "label": "plastic_rigid"}
+{"text": "라면 봉지", "label": "plastic_film"}
+{"text": "비닐팩", "label": "plastic_film"}
+{"text": "택배 비닐 포장", "label": "plastic_film"}
+{"text": "사과 껍질", "label": "food_scraps"}
+{"text": "수박 껍질", "label": "food_scraps"}
+{"text": "오이 껍질", "label": "food_scraps"}
+{"text": "상한 채소", "label": "food_scraps"}
+{"text": "시든 상추", "label": "food_scraps"}
+{"text": "커피 찌꺼기", "label": "food_scraps"}
+{"text": "낙엽", "label": "yard_waste"}
+{"text": "잔디 깎은 것", "label": "yard_waste"}
+{"text": "나뭇가지", "label": "yard_waste"}
+{"text": "시든 화분", "label": "yard_waste"}
+{"text": "화단 흙", "label": "yard_waste"}
+{"text": "폐형광등", "label": "hazardous"}
+{"text": "페인트 통", "label": "hazardous"}
+{"text": "시너", "label": "hazardous"}
+{"text": "농약", "label": "hazardous"}
+{"text": "수은 체온계", "label": "hazardous"}
+{"text": "건전지", "label": "battery"}
+{"text": "리튬 배터리", "label": "battery"}
+{"text": "충전지", "label": "battery"}
+{"text": "폐휴대폰", "label": "e_waste"}
+{"text": "전자레인지", "label": "e_waste"}
+{"text": "밥솥", "label": "e_waste"}
+{"text": "충전기", "label": "e_waste"}
+{"text": "프린터", "label": "e_waste"}
+{"text": "헌옷", "label": "textile"}
+{"text": "낡은 티셔츠", "label": "textile"}
+{"text": "니트", "label": "textile"}
+{"text": "커튼", "label": "textile"}
+{"text": "수건", "label": "textile"}
+{"text": "우산", "label": "bulky"}
+{"text": "세탁기", "label": "bulky"}
+{"text": "책상", "label": "bulky"}
+{"text": "자전거", "label": "bulky"}
+{"text": "기저귀", "label": "composite"}
+{"text": "물티슈", "label": "composite"}
+{"text": "치약", "label": "composite"}
+{"text": "마스크", "label": "composite"}
+{"text": "담배꽁초", "label": "composite"}
+{"text": "컵라면", "label": "composite"}
+{"text": "은박지", "label": "residual"}
+{"text": "마늘 껍질", "label": "residual"}
+{"text": "귤 껍질", "label": "residual"}
+{"text": "티백", "label": "residual"}
+{"text": "볼펜", "label": "residual"}
+{"text": "옷걸이", "label": "residual"}
+{"text": "종이호일", "label": "residual"}
+{"text": "헌 옷가지", "label": "textile"}
+{"text": "낡은 후드티", "label": "textile"}
+{"text": "빈 맥주병", "label": "glass"}
+{"text": "빈 유리병", "label": "glass"}
+{"text": "깨진 사기그릇", "label": "residual"}
+{"text": "깨진 그릇", "label": "residual"}
+{"text": "빨대", "label": "residual"}
+{"text": "일회용 숟가락", "label": "residual"}
+{"text": "일회용 플라스틱 포크", "label": "residual"}
+{"text": "면도기", "label": "residual"}
+{"text": "빗", "label": "residual"}
+{"text": "고무호스", "label": "residual"}
+{"text": "현수막", "label": "residual"}
+{"text": "사용한 화장지", "label": "residual"}
+{"text": "사진 인화지", "label": "residual"}
+{"text": "양초", "label": "residual"}
+{"text": "장난감 블록", "label": "residual"}
+{"text": "장난감 자동차", "label": "residual"}
+{"text": "껌", "label": "residual"}
+{"text": "정수기 필터", "label": "composite"}
+{"text": "종이 봉투", "label": "paper"}
+{"text": "달걀판", "label": "cardboard"}
+{"text": "두부 포장 용기", "label": "plastic_rigid"}
+{"text": "다 쓴 샴푸 통", "label": "plastic_rigid"}
+{"text": "빈 페트병", "label": "plastic_rigid"}
+{"text": "우유 플라스틱병", "label": "plastic_rigid"}
+{"text": "전선", "label": "e_waste"}
+{"text": "케이블", "label": "e_waste"}
+{"text": "리모컨", "label": "e_waste"}
+{"text": "안락의자", "label": "bulky"}
+{"text": "서랍장", "label": "bulky"}
+{"text": "화장대", "label": "bulky"}
+{"text": "돗자리", "label": "bulky"}
+{"text": "장판", "label": "bulky"}
+{"text": "양말", "label": "textile"}
+{"text": "모자", "label": "textile"}
+{"text": "담요", "label": "textile"}
+{"text": "먹다 남은 치킨", "label": "food_scraps"}
+{"text": "상한 우유", "label": "food_scraps"}
+{"text": "썩은 과일", "label": "food_scraps"}
+{"text": "국자", "label": "metal"}
+{"text": "가위", "label": "metal"}
+{"text": "냄비 뚜껑", "label": "metal"}
+{"text": "electric toothbrush", "label": "e_waste"}
+{"text": "battery-powered toothbrush", "label": "e_waste"}
+{"text": "toothbrush with a battery inside", "label": "e_waste"}
+{"text": "aerosol spray can with some left", "label": "hazardous"}
+{"text": "insect spray", "label": "hazardous"}
+{"text": "빈 참치캔", "label": "metal"}
+{"text": "빈 스프캔", "label": "metal"}
+{"text": "못", "label": "metal"}
+{"text": "나사", "label": "metal"}
+{"text": "열쇠", "label": "metal"}
+{"text": "깨진 접시", "label": "residual"}
+{"text": "포장 테이프", "label": "residual"}
+{"text": "스티커", "label": "residual"}
+{"text": "볼펜심", "label": "residual"}
+{"text": "크레파스", "label": "residual"}
+{"text": "색연필", "label": "residual"}
+{"text": "지우개", "label": "residual"}
+{"text": "화장품 용기", "label": "plastic_rigid"}
+{"text": "로션 통", "label": "plastic_rigid"}
+{"text": "김치통", "label": "plastic_rigid"}
+{"text": "된장 통", "label": "plastic_rigid"}
+{"text": "생수병", "label": "plastic_rigid"}
+{"text": "빈 계란판", "label": "cardboard"}
+{"text": "택배 송장", "label": "residual"}
+{"text": "서류 봉투", "label": "paper"}
+{"text": "인형", "label": "residual"}
+{"text": "쿠션", "label": "bulky"}
+{"text": "텐트", "label": "bulky"}
+{"text": "목재 의자", "label": "bulky"}
+{"text": "전등 갓", "label": "residual"}
+{"text": "영수증 뭉치", "label": "composite"}
+{"text": "약통", "label": "residual"}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+var/
+data/model.json
+.coverage
+.pytest_cache/
+.DS_Store
