@@ -59,8 +59,8 @@ routed” goes up.
 ## How it was built
 
 * **Classifier:** multinomial Naive Bayes over words, word bigrams and character
-  trigrams, plus a 532-entry synonym lexicon — trained from 566 hand-labelled household
-  items across 15 streams (220 of them Korean). Trains in 0.2 s, ships as a JSON file.
+  trigrams, plus a 562-entry synonym lexicon — trained from 640 hand-labelled household
+  items across 15 streams (238 of them Korean). Trains in 0.2 s, ships as a JSON file.
 * **Rule engine:** per-profile ordered rules (text rules → condition rules → base route)
   with a trace entry — rule id, note and `source_url` — for each decision.
 * **Impact model:** per-stream CO₂e factors as low/mid/high ranges with per-category
@@ -96,12 +96,12 @@ routed” goes up.
 * **Seoul, two fixed 25-item sets: 25/25 English and 25/25 Korean on each**, zero wrong
   answers — one set built in round 1, one written from the Seoul 2025 criteria and absent
   from the training corpus (a test asserts that). Every answer traced to its source.
-* 98.6% accuracy on a 71-item holdout, reported alongside the caveat that it is
+* 97.2% accuracy on a 71-item holdout, reported alongside the caveat that it is
   in-distribution.
-* 100% abstention on deliberately vague descriptions — the metric that protects a
-  recycling stream.
+* 14 of 15 deliberately vague descriptions are refused rather than guessed — the metric
+  that protects a recycling stream.
 * Zero third-party dependencies: `./run.sh` and it runs, offline, in under a second.
-* 161 tests, all passing, in about 2.8 s — including the failure paths, not just the
+* 182 tests, all passing, in about 2.3 s — including the failure paths, not just the
   happy path — with CI on every push.
 
 ## What I learned
@@ -131,7 +131,8 @@ it becomes a test.
 6) Type "some plastic junk" → Check your local service (abstains)
 7) Type "소주병" → Bottle deposit return (공병 보증금)
 8) Paste a list into "Route a whole bag" → table + totals; "Reset demo" clears the counter
-9) make test → 161 tests OK; make eval-seoul → fixed 25 and unseen 25, each EN 25/25 / KO 25/25
+9) make test → 182 tests OK; make eval-seoul → fixed 25 and unseen 25 each EN 25/25 / KO 25/25,
+   and 25 paraphrases at EN 22/25 / KO 12/25 with no wrong answers
 ```
 
 ## Links (fill at submission time)

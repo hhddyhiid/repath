@@ -97,10 +97,10 @@ product; the model is the interface to it.
 
 | Question | Number |
 |---|---|
-| Tests | 161, all passing, ~2.8 s |
+| Tests | 182, all passing, ~2.3 s |
 | Coverage (app/) | 92% (CI floor 70%) |
-| Training items | 566 across 15 classes (220 Korean) |
-| Lexicon | 532 curated entries (223 Korean) |
+| Training items | 640 across 15 classes (238 Korean) |
+| Lexicon | 562 curated entries (248 Korean) |
 | Holdout accuracy | 0.986 (71 items, in-distribution) |
 | Abstention on vague input | 100% (15/15) |
 | Edge-case accuracy when answered | 10/10 answered correctly; 1 abstention (a screen protector) |

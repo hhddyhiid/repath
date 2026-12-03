@@ -11,17 +11,31 @@ from .impact import ImpactModel
 from .rules import CONDITION_IDS, RuleEngine, UNKNOWN_ROUTE
 from .store import Store
 from .text import char_ngrams
+from .text import noun_forms
 from .text import tokens as text_tokens
 
 CONFIDENCE_FLOOR = 0.50
 COVERAGE_FLOOR = 0.35
 CLARIFY_CEILING = 0.85
 
+#: Phrases that say the item does not work. Round-3 review (R-P1-8): only "not
+#: working" was listed, so "my electric toothbrush stopped working" read 'working' as a
+#: good-condition word and the broken appliance was offered for donation. Negated and
+#: stopped forms are their own phrases, and they are checked before the good words.
 BROKEN_WORDS = (
     "broken", "cracked", "smashed", "shattered", "snapped", "dead", "not working",
-    "faulty", "torn", "ripped", "out of order", "moth-eaten", "dried-out", "dried up", "깨진", "깨짐", "부서진", "고장난", "찢어진",
+    "stopped working", "stops working", "stopped turning on", "stops turning on",
+    "won't turn on", "wont turn on", "won't switch on", "wont switch on",
+    "won't power on", "no longer works", "no longer working", "doesn't work",
+    "does not work", "isn't working", "not turning on", "not switching on",
+    "faulty", "torn", "ripped", "out of order", "moth-eaten", "dried-out", "dried up",
+    "깨진", "깨짐", "깨져", "부서진", "고장난", "고장", "찢어진",
+    "안 켜지는", "안 켜짐", "켜지지", "작동하지", "작동 안", "멈춘", "멈췄", "먹통",
 )
-GOOD_WORDS = ("working", "new", "unused", "like new", "good condition", "clean", "intact", "wearable", "작동하는", "새것")
+GOOD_WORDS = (
+    "working", "new", "unused", "like new", "good condition", "clean", "intact", "wearable",
+    "still good", "still fine", "in good shape", "작동하는", "새것", "멀쩡한",
+)
 WORN_WORDS = ("worn", "frayed", "holes", "stained", "old", "used", "hand-me-down", "scratch", "낡은", "오래된", "헌")
 DIRTY_WORDS = ("dirty", "greasy", "oily", "food-soaked", "mouldy", "moldy", "unwashed", "기름", "더러운", "음식물 묻은", "묻은")
 
@@ -52,7 +66,20 @@ def _word_pattern(word: str) -> re.Pattern:
     return re.compile(rf"(?<![a-z0-9\uac00-\ud7a3]){re.escape(word)}(?![a-z0-9\uac00-\ud7a3])")
 
 
-_CONDITION_PATTERNS = {word: _word_pattern(word) for word in BROKEN_WORDS + GOOD_WORDS + WORN_WORDS + DIRTY_WORDS}
+#: 'working' must not fire when it is the tail of a broken phrase ('stopped working',
+#: 'no longer working'). BROKEN_WORDS is checked first, but strip_condition_words walks
+#: the patterns individually, so the good word itself has to refuse those contexts too
+#: (R-P1-8: the negative lookbehind the review asked for).
+_CONDITION_OVERRIDES = {
+    "working": re.compile(
+        r"(?<!not )(?<!no longer )(?<!stopped )(?<!stops )(?<!never )(?<!quit )(?<!isn't )"
+        r"working(?![a-z0-9\uac00-\ud7a3])"
+    ),
+}
+_CONDITION_PATTERNS = {
+    word: _CONDITION_OVERRIDES.get(word) or _word_pattern(word)
+    for word in BROKEN_WORDS + GOOD_WORDS + WORN_WORDS + DIRTY_WORDS
+}
 _VAGUE_RE = re.compile(r"(?<![a-z])(" + "|".join(re.escape(w) for w in VAGUE_NOUNS) + r")(?![a-z])")
 
 
@@ -193,11 +220,16 @@ class RepathService:
         route_info = self.rules.route_info(decision_route, profile)
         impact = self.impact.estimate(category if not unknown else "composite", decision_route, kg)
 
+        # One question is better than a dead end. An answered item only gets the
+        # question when the material is still genuinely open (no material word, or a
+        # composite reading); an abstention gets it whenever the noun is ambiguous at
+        # all, because 'check locally' with no way forward is where round 3 found
+        # English paraphrases dying.
         clarify = None
-        if decision_route != UNKNOWN_ROUTE:
-            candidate = self.rules.clarify_for(item)
+        candidate = self.rules.clarify_for(item)
+        if candidate:
             names_material = any(word in item.lower() for word in MATERIAL_WORDS)
-            if candidate and (not names_material or category == "composite"):
+            if decision_route == UNKNOWN_ROUTE or not names_material or category == "composite":
                 clarify = {"question": candidate["question"], "options": candidate["options"]}
 
         profile_payload = self.rules.profiles.get(profile, {})
@@ -333,7 +365,7 @@ class RepathService:
         known_words = self._known_words()
         score = 0.0
         for word in words:
-            if word in known_words:
+            if any(form in known_words for form in noun_forms(word)):
                 score += 1.0
                 continue
             grams = [f"c:{gram}" for gram in char_ngrams(word)]

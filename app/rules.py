@@ -151,7 +151,12 @@ class RuleEngine:
             if not self._matches(rule["when"], lowered, category, words):
                 continue
             trace.append({"rule": rule["id"], "note": rule["note"], "source_url": rule.get("source_url", "")})
-            return Decision(rule["route"], category, profile.get("where", {}).get(rule["route"]), trace)
+            # A text rule may also correct the material, exactly like a guard: the
+            # classifier sees '전동 칫솔' as mixed plastic, but the rule that names
+            # small electronics has to be able to say so in the category and cost too.
+            return Decision(
+                rule["route"], rule.get("sets_category", category), profile.get("where", {}).get(rule["route"]), trace
+            )
 
         if condition in CONDITIONS:
             for rule in profile.get("condition_rules", []):

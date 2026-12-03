@@ -323,6 +323,16 @@
       },
       "condition_rules": [
         {
+          "id": "seoul-textile-broken",
+          "when": {
+            "condition": "broken",
+            "category": "textile"
+          },
+          "route": "general_waste",
+          "note": "찢어지거나 망가진 옷은 의류 수거함에서 받지 않습니다(재활용 불가 의류 → 종량제). A torn or damaged garment is 종량제, not a donation.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
           "id": "seoul-textile-like-new",
           "when": {
             "category": "textile",
@@ -494,7 +504,16 @@
               "색지",
               "사용한 화장지",
               "화장지",
-              "방수 포스터"
+              "방수 포스터",
+              "baking paper",
+              "baking parchment",
+              "유산지",
+              "wax paper",
+              "기름종이",
+              "waterproof poster",
+              "코팅 포스터",
+              "코팅포스터",
+              "코팅 전단"
             ]
           },
           "route": "general_waste",
@@ -628,7 +647,11 @@
               "양파망",
               "onion net",
               "net bag",
-              "그물망"
+              "그물망",
+              "망사 봉지",
+              "망사봉지",
+              "양파 망",
+              "양파 그물망"
             ]
           },
           "route": "recycle_soft_plastic",
@@ -653,24 +676,26 @@
         {
           "id": "seoul-milk-carton",
           "when": {
-            "contains": [
-              "milk carton",
-              "juice carton",
-              "우유팩",
-              "우유 팩",
-              "종이팩",
-              "두유팩",
-              "주스팩",
-              "주스 팩",
-              "쥬스팩",
-              "쥬스 팩",
-              "음료팩",
-              "음료 팩",
-              "juice box",
-              "milk pack",
-              "tetra pak",
-              "tetrapak",
-              "tetra"
+            "all_of_any": [
+              [
+                "milk",
+                "juice",
+                "soy",
+                "cream",
+                "우유",
+                "두유",
+                "주스",
+                "쥬스",
+                "음료",
+                "크림"
+              ],
+              [
+                "carton",
+                "pack",
+                "box",
+                "팩",
+                "종이팩"
+              ]
             ]
           },
           "route": "carton_bank",
@@ -715,6 +740,82 @@
           },
           "route": "ewaste_dropoff",
           "note": "전지·전구가 달린 장식 조명은 폐가전(초소형 전자제품)으로 배출하고, 건전지는 따로 빼서 전지류 수거함에 넣습니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-fluorescent-broken",
+          "when": {
+            "all_of_any": [
+              [
+                "fluorescent",
+                "형광등",
+                "tube light",
+                "cfl",
+                "삼파장",
+                "neon tube"
+              ],
+              [
+                "깨진",
+                "깨져",
+                "깨짐",
+                "깨졌",
+                "부서진",
+                "broken",
+                "broke",
+                "cracked",
+                "shattered",
+                "smashed",
+                "산산조각",
+                "박살",
+                "깨부순",
+                "깨부러진"
+              ]
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "깨진 형광등은 소량이면 폐형광등 수거함에 넣지 말고 신문지에 싸서 종량제 봉투로 배출합니다(수은이 새어 나올 수 있고, 수거함은 파손품을 받지 않습니다). A broken tube is small-quantity 종량제; only intact tubes go in the 폐형광등 box.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-electric-toothbrush",
+          "when": {
+            "contains": [
+              "전동 칫솔",
+              "전동칫솔",
+              "충전식 칫솔",
+              "전동 칫솔",
+              "electric toothbrush",
+              "electric toothbrushes",
+              "rechargeable toothbrush",
+              "sonic toothbrush",
+              "usb toothbrush",
+              "battery toothbrush",
+              "toothbrush and charger"
+            ]
+          },
+          "sets_category": "e_waste",
+          "route": "ewaste_dropoff",
+          "note": "전동 칫솔은 폐가전(초소형 전자제품)으로 배출하고, 충전독과 배터리는 따로 빼서 전지류 수거함에 넣습니다. An electric or rechargeable toothbrush is small e-waste, not 종량제 — the manual-toothbrush guard deliberately lets 전동 through so this rule can catch it.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-toothpaste-tube",
+          "when": {
+            "all_of_any": [
+              [
+                "치약",
+                "toothpaste"
+              ],
+              [
+                "튜브",
+                "tube"
+              ]
+            ]
+          },
+          "sets_category": "plastic_rigid",
+          "route": "recycle_containers",
+          "note": "치약 튜브는 내용물을 비우고 납작하게 눌러 합성수지 용기류로 배출합니다. Squeeze the toothpaste tube empty and it goes out as rigid plastic packaging.",
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         },
         {
@@ -979,10 +1080,40 @@
               "에어캡",
               "뽁뽁이",
               "air cap"
+            ],
+            "contains_not": [
+              "봉투",
+              "envelope",
+              "mailer"
             ]
           },
           "route": "recycle_soft_plastic",
           "note": "뽁뽁이 is flattened and put in 비닐류.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-paper-envelope",
+          "when": {
+            "contains": [
+              "봉투",
+              "envelope",
+              "envelopes"
+            ],
+            "contains_not": [
+              "비닐",
+              "에어캡",
+              "완충",
+              "택배",
+              "배송",
+              "plastic",
+              "padded",
+              "bubble",
+              "courier"
+            ]
+          },
+          "sets_category": "paper",
+          "route": "recycle_paper",
+          "note": "종이 봉투(은행 우편물·청구서 봉투)는 종이류입니다. 창이 붙은 봉투는 비닐 창을 떼어 내고 종이로 냅니다. A paper envelope is 종이류; a plastic courier bag is not.",
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         },
         {
@@ -997,6 +1128,17 @@
               "비닐봉지",
               "비닐봉투",
               "봉투"
+            ],
+            "contains_not": [
+              "편지",
+              "우편",
+              "letter",
+              "envelope",
+              "mail",
+              "에어캡",
+              "padded",
+              "완충",
+              "bubble"
             ]
           },
           "route": "recycle_soft_plastic",
@@ -1015,7 +1157,9 @@
               "완충 봉투",
               "mailing envelope",
               "padded mailing",
-              "완충재 봉투"
+              "완충재 봉투",
+              "완충봉투",
+              "뽁뽁이 봉투"
             ]
           },
           "route": "general_waste",
@@ -1041,6 +1185,59 @@
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         },
         {
+          "id": "seoul-mail-paper",
+          "when": {
+            "contains": [
+              "letter",
+              "letters",
+              "envelope",
+              "envelopes",
+              "편지",
+              "우편엽서",
+              "엽서"
+            ]
+          },
+          "sets_category": "paper",
+          "route": "recycle_paper",
+          "note": "편지·봉투·엽서는 종이류입니다(비닐 창이 붙은 봉투는 창을 떼어 내고). Letters and paper envelopes are paper recycling.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-cork",
+          "when": {
+            "words": [
+              "cork",
+              "corks",
+              "코르크",
+              "마개"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "코르크 마개는 종량제입니다(병은 유리류로 따로). A cork stopper is 종량제; the bottle itself is glass.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-wine-bottle",
+          "when": {
+            "all_of_any": [
+              [
+                "wine",
+                "와인"
+              ],
+              [
+                "bottle",
+                "bottles",
+                "병"
+              ]
+            ]
+          },
+          "sets_category": "glass",
+          "route": "recycle_glass",
+          "note": "와인병은 공병 보증금 대상이 아니라 유리류로 배출합니다. Wine bottles are glass recycling (the deposit applies to 소주·맥주 bottles).",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
           "id": "seoul-flooring",
           "when": {
             "contains": [
@@ -1055,6 +1252,27 @@
           },
           "route": "bulky_pickup",
           "note": "장판·돗자리·천막은 비닐류가 아니라 대형폐기물입니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-pens",
+          "when": {
+            "words": [
+              "pen",
+              "pens",
+              "marker",
+              "markers",
+              "highlighter",
+              "highlighters",
+              "볼펜",
+              "마커",
+              "형광펜",
+              "사인펜",
+              "연필"
+            ]
+          },
+          "route": "general_waste",
+          "note": "볼펜·마커·형광펜은 재질이 섞여 있어 종량제입니다. A dried-out pen or marker is 종량제, not rigid plastic packaging.",
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         },
         {
@@ -1075,7 +1293,10 @@
           "when": {
             "contains": [
               "chopstick",
-              "젓가락"
+              "젓가락",
+              "wooden stick",
+              "wooden sticks",
+              "나무 꼬치"
             ]
           },
           "route": "general_waste",
@@ -1098,6 +1319,75 @@
           },
           "route": "general_waste",
           "note": "침구류 is not a wearable textile: 종량제, or a 대형폐기물 sticker if it is bulky.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-straw",
+          "when": {
+            "contains": [
+              "straw",
+              "빨대",
+              "빨대류"
+            ],
+            "contains_not": [
+              "straw hat",
+              "straw basket",
+              "밀짚",
+              "짚모자"
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "빨대는 종량제입니다. 일회용 빨대는 재질을 가리지 않고 종량제 봉투로 배출합니다.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-mixed-folder",
+          "when": {
+            "all_of_any": [
+              [
+                "folder",
+                "file folder",
+                "binder",
+                "파일",
+                "바인더"
+              ],
+              [
+                "plastic",
+                "플라스틱",
+                "metal ring",
+                "metal rings",
+                "ring binder",
+                "쇠 고리",
+                "링"
+              ]
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "쇠 고리가 달린 플라스틱 파일·바인더는 재질이 섞여 있어 종량제입니다. A plastic folder with metal rings is mixed material: 종량제, not paper recycling.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-bread-bag",
+          "when": {
+            "all_of_any": [
+              [
+                "bread",
+                "빵"
+              ],
+              [
+                "bag",
+                "봉지",
+                "봉투",
+                "wrapper",
+                "포장"
+              ]
+            ]
+          },
+          "sets_category": "plastic_film",
+          "route": "recycle_soft_plastic",
+          "note": "빵 봉지는 비닐류로 배출합니다(내용물을 털어 내고). A bread bag is soft plastic film, not food waste.",
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         }
       ],
@@ -1124,7 +1414,6 @@
         {
           "id": "seoul-guard-bones",
           "when": {
-            "category": "food_scraps",
             "contains": [
               "bone",
               "뼈"
@@ -1184,7 +1473,13 @@
               "orange peels",
               "오렌지 껍질",
               "딱딱한 과일 껍데기",
-              "pineapple peel"
+              "pineapple peel",
+              "potato peel",
+              "potato peels",
+              "감자 껍질",
+              "감자껍질",
+              "고구마 껍질",
+              "고구마껍질"
             ]
           },
           "sets_category": "residual",
@@ -1386,6 +1681,29 @@
           "sets_category": "residual",
           "route": "general_waste",
           "note": "랩( cling film )은 얇고 음식물이 묻어 종량제입니다. Seoul does not take household wrap as 비닐류.",
+          "source_url": "https://news.seoul.go.kr/env/archives/564022"
+        },
+        {
+          "id": "seoul-guard-potato-peel",
+          "when": {
+            "all_of_any": [
+              [
+                "potato",
+                "potatoes",
+                "감자",
+                "고구마"
+              ],
+              [
+                "peel",
+                "peels",
+                "skin",
+                "껍질"
+              ]
+            ]
+          },
+          "sets_category": "residual",
+          "route": "general_waste",
+          "note": "감자·고구마 껍질은 종량제입니다. Potato and sweet-potato peel is 종량제, not food waste.",
           "source_url": "https://news.seoul.go.kr/env/archives/564022"
         }
       ]
@@ -2173,7 +2491,113 @@
           "category": "cardboard"
         }
       ]
+    },
+    "tray": {
+      "question": "What is the tray made of?",
+      "options": [
+        {
+          "label": "Rigid plastic",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Foam / polystyrene",
+          "category": "composite"
+        },
+        {
+          "label": "Aluminium",
+          "category": "metal"
+        },
+        {
+          "label": "Paper or card",
+          "category": "paper"
+        }
+      ]
+    },
+    "tube": {
+      "question": "What is the tube made of?",
+      "options": [
+        {
+          "label": "Plastic (toothpaste, cream)",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Foil-lined or multilayer",
+          "category": "composite"
+        },
+        {
+          "label": "Cardboard core",
+          "category": "cardboard"
+        }
+      ]
+    },
+    "packet": {
+      "question": "What does the packet feel like?",
+      "options": [
+        {
+          "label": "Plain plastic film",
+          "category": "plastic_film"
+        },
+        {
+          "label": "Foil- or paper-lined",
+          "category": "composite"
+        },
+        {
+          "label": "Paper",
+          "category": "paper"
+        }
+      ]
+    },
+    "poster": {
+      "question": "What kind of poster is it?",
+      "options": [
+        {
+          "label": "Plain paper",
+          "category": "paper"
+        },
+        {
+          "label": "Coated / waterproof paper",
+          "category": "composite"
+        },
+        {
+          "label": "Fabric banner",
+          "category": "textile"
+        }
+      ]
+    },
+    "folder": {
+      "question": "What is the folder made of?",
+      "options": [
+        {
+          "label": "Plastic",
+          "category": "plastic_rigid"
+        },
+        {
+          "label": "Plastic with metal rings",
+          "category": "composite"
+        },
+        {
+          "label": "Cardboard",
+          "category": "cardboard"
+        }
+      ]
+    },
+    " mat ": {
+      "question": "What is the mat made of?",
+      "options": [
+        {
+          "label": "Fabric or cotton",
+          "category": "textile"
+        },
+        {
+          "label": "Foam or rubber",
+          "category": "composite"
+        },
+        {
+          "label": "Rigid plastic",
+          "category": "plastic_rigid"
+        }
+      ]
     }
   },
-  "version": "2026-12-03"
+  "version": "2026-12-03.6"
 }

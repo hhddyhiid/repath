@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Iterable, Sequence
 
 from .text import features as extract_features
+from .text import noun_forms
 from .text import tokens as text_tokens
 
 ALPHA = 0.5
@@ -83,9 +84,11 @@ class NaiveBayes:
         feats = extract_features(text, self.char_weight)
         lowered = f" {text.lower()} "
         for word in set(text_tokens(text)):
-            if word in self.lexicon:
-                key = f"x:{word}"
-                feats[key] = feats.get(key, 0.0) + LEXICON_WEIGHT
+            for form in noun_forms(word):
+                if form in self.lexicon:
+                    key = f"x:{form}"
+                    feats[key] = feats.get(key, 0.0) + LEXICON_WEIGHT
+                    break
         for phrase in self.lexicon:
             if " " in phrase and phrase in lowered:
                 key = f"x:{phrase}"

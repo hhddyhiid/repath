@@ -4,11 +4,11 @@ PY ?= python3
 
 help:
 	@echo "make dev         - start Repath on http://127.0.0.1:8000"
-	@echo "make test        - run the full unittest suite (161 tests)"
+	@echo "make test        - run the full unittest suite (182 tests)"
 	@echo "make cov         - tests with a coverage report on app/ (needs coverage.py)"
 	@echo "make train       - retrain the classifier and print a holdout report"
 	@echo "make eval        - honest evaluation (holdout + vague-input abstention)"
-	@echo "make eval-seoul  - both 25-item Seoul sets (fixed + unseen), English and Korean"
+	@echo "make eval-seoul  - three 25-item Seoul sets (fixed, unseen, paraphrased), EN + KO"
 	@echo "make demo        - print a scripted API tour of the golden path"
 	@echo "make clean       - remove the local demo database and retrain the model"
 	@echo "make package     - build the submission tarball (see scripts/package.sh)"

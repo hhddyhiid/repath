@@ -1,14 +1,18 @@
 $ python3 -m app.train
 {
-  "samples_seen": 566,
+  "samples_seen": 640,
   "classes": 15,
   "holdout": {
     "samples": 71,
-    "accuracy": 0.9859,
+    "accuracy": 0.9718,
     "weak_labels": {
-      "battery": {
-        "correct": 5,
-        "total": 6
+      "composite": {
+        "correct": 6,
+        "total": 7
+      },
+      "e_waste": {
+        "correct": 6,
+        "total": 7
       }
     }
   }

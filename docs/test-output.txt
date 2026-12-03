@@ -57,6 +57,23 @@ test_persists_to_file (tests.test_impact.StoreTests.test_persists_to_file) ... o
 test_recent_is_newest_first (tests.test_impact.StoreTests.test_recent_is_newest_first) ... ok
 test_reset_clears_everything (tests.test_impact.StoreTests.test_reset_clears_everything) ... ok
 test_stats_aggregate_correctly (tests.test_impact.StoreTests.test_stats_aggregate_correctly) ... ok
+test_broken_electronics_are_not_offered_for_donation (tests.test_round3_fixes.BrokenConditionTests.test_broken_electronics_are_not_offered_for_donation) ... ok
+test_stopped_working_is_broken_not_good (tests.test_round3_fixes.BrokenConditionTests.test_stopped_working_is_broken_not_good) ... ok
+test_stripping_leaves_an_item_to_classify (tests.test_round3_fixes.BrokenConditionTests.test_stripping_leaves_an_item_to_classify) ... ok
+test_working_still_means_good_on_its_own (tests.test_round3_fixes.BrokenConditionTests.test_working_still_means_good_on_its_own) ... ok
+test_broken_tube_is_general_waste (tests.test_round3_fixes.BrokenFluorescentTests.test_broken_tube_is_general_waste) ... ok
+test_intact_tube_still_goes_to_the_lamp_box (tests.test_round3_fixes.BrokenFluorescentTests.test_intact_tube_still_goes_to_the_lamp_box) ... ok
+test_electric_toothbrush_is_small_e_waste (tests.test_round3_fixes.ElectricToothbrushTests.test_electric_toothbrush_is_small_e_waste) ... ok
+test_manual_toothbrush_is_still_volume_rate_bag (tests.test_round3_fixes.ElectricToothbrushTests.test_manual_toothbrush_is_still_volume_rate_bag) ... ok
+test_an_abstention_on_an_ambiguous_noun_offers_a_question (tests.test_round3_fixes.NaturalPhrasingTests.test_an_abstention_on_an_ambiguous_noun_offers_a_question)
+'check locally' with no way forward is a dead end; ask one question instead. ... ok
+test_function_words_are_not_features (tests.test_round3_fixes.NaturalPhrasingTests.test_function_words_are_not_features) ... ok
+test_korean_particles_are_stripped_for_coverage (tests.test_round3_fixes.NaturalPhrasingTests.test_korean_particles_are_stripped_for_coverage) ... ok
+test_use_case_descriptions_get_an_answer (tests.test_round3_fixes.NaturalPhrasingTests.test_use_case_descriptions_get_an_answer) ... ok
+test_vague_descriptions_still_abstain (tests.test_round3_fixes.NaturalPhrasingTests.test_vague_descriptions_still_abstain) ... ok
+test_new_rules_are_sourced (tests.test_round3_fixes.RulePackTests.test_new_rules_are_sourced) ... ok
+test_text_rule_can_correct_the_category (tests.test_round3_fixes.RulePackTests.test_text_rule_can_correct_the_category) ... ok
+test_toothpaste_tube_is_rigid_plastic_packaging (tests.test_round3_fixes.ToothpasteTubeTests.test_toothpaste_tube_is_rigid_plastic_packaging) ... ok
 test_battery_never_goes_in_a_curbside_bin (tests.test_rules.BaseRouteTests.test_battery_never_goes_in_a_curbside_bin) ... ok
 test_composite_goes_to_general_waste (tests.test_rules.BaseRouteTests.test_composite_goes_to_general_waste) ... ok
 test_food_scraps_composted (tests.test_rules.BaseRouteTests.test_food_scraps_composted) ... ok
@@ -121,6 +138,11 @@ test_the_criteria_the_review_called_out (tests.test_seoul_fresh.SeoulFreshTests.
 The four answers round 2 named as the expensive ones must be right now. ... ok
 test_the_question_set_is_intact (tests.test_seoul_fresh.SeoulFreshTests.test_the_question_set_is_intact) ... ok
 test_the_question_set_is_not_in_the_training_corpus (tests.test_seoul_fresh.SeoulFreshTests.test_the_question_set_is_not_in_the_training_corpus) ... ok
+test_english_paraphrases (tests.test_seoul_natural.SeoulNaturalTests.test_english_paraphrases) ... ok
+test_korean_paraphrases (tests.test_seoul_natural.SeoulNaturalTests.test_korean_paraphrases) ... ok
+test_never_answers_wrong (tests.test_seoul_natural.SeoulNaturalTests.test_never_answers_wrong) ... ok
+test_the_question_set_is_intact (tests.test_seoul_natural.SeoulNaturalTests.test_the_question_set_is_intact) ... ok
+test_the_question_set_is_not_in_the_training_corpus (tests.test_seoul_natural.SeoulNaturalTests.test_the_question_set_is_not_in_the_training_corpus) ... ok
 test_alternatives_are_offered (tests.test_service.AnalyzeTests.test_alternatives_are_offered) ... ok
 test_ambiguous_item_asks_a_clarifying_question (tests.test_service.AnalyzeTests.test_ambiguous_item_asks_a_clarifying_question) ... ok
 test_bad_condition_is_rejected (tests.test_service.AnalyzeTests.test_bad_condition_is_rejected) ... ok
@@ -172,63 +194,47 @@ test_the_page_has_a_translation_for_every_marked_element (tests.test_web_i18n.In
 test_the_service_worker_ships_the_language_pack (tests.test_web_i18n.InterfaceStringsTests.test_the_service_worker_ships_the_language_pack) ... ok
 
 ----------------------------------------------------------------------
-Ran 161 tests in 2.046s
+Ran 182 tests in 2.309s
 
 OK
-
-$ python3 -m coverage run --source=app -m unittest discover -s tests -t .
-Ran 161 tests in 2.452s
-
-OK
-
-$ python3 -m coverage report
-Name                Stmts   Miss  Cover
----------------------------------------
-app/__init__.py         1      0   100%
-app/__main__.py         3      3     0%
-app/classifier.py     137      5    96%
-app/impact.py          29      0   100%
-app/rules.py          108      4    96%
-app/server.py         164     17    90%
-app/service.py        155      7    95%
-app/store.py           47      0   100%
-app/text.py            34      1    97%
-app/train.py           15     15     0%
----------------------------------------
-TOTAL                 693     52    92%
 
 $ python3 scripts/evaluate.py
 {
   "holdout": {
     "samples": 71,
-    "correct": 70,
-    "accuracy": 0.9859
+    "correct": 69,
+    "accuracy": 0.9718
   },
   "vague_input": {
     "samples": 15,
-    "abstained": 15,
-    "answered": 0,
-    "abstention_rate": 1.0
+    "abstained": 14,
+    "answered": 1,
+    "abstention_rate": 0.933
   },
   "descriptive_input": {
     "samples": 11,
-    "answered": 10,
-    "abstained": 1,
+    "answered": 9,
+    "abstained": 2,
     "answered_wrong": 0,
-    "correct": 10,
+    "correct": 9,
     "accuracy_when_answered": 1.0,
-    "accuracy_over_all_samples": 0.909,
+    "accuracy_over_all_samples": 0.818,
     "misses": [
       {
         "text": "cracked phone screen protector",
         "expected": "plastic_film",
+        "got": "abstained"
+      },
+      {
+        "text": "empty propane camping canister",
+        "expected": "hazardous",
         "got": "abstained"
       }
     ]
   },
   "per_class": {
     "battery": {
-      "correct": 5,
+      "correct": 6,
       "total": 6
     },
     "bulky": {
@@ -240,11 +246,11 @@ $ python3 scripts/evaluate.py
       "total": 3
     },
     "composite": {
-      "correct": 7,
+      "correct": 6,
       "total": 7
     },
     "e_waste": {
-      "correct": 7,
+      "correct": 6,
       "total": 7
     },
     "food_scraps": {
@@ -299,7 +305,10 @@ baseline  data/seoul_baseline.jsonl  (25 items)
 fresh     data/seoul_fresh.jsonl  (25 items)
   EN  correct 25/25  wrong 0  abstained 0  floor 20
   KO  correct 25/25  wrong 0  abstained 0  floor 15
+natural   data/seoul_natural.jsonl  (25 items)
+  EN  correct 22/25  wrong 0  abstained 3  floor 20
+  KO  correct 12/25  wrong 0  abstained 13  floor 10
 
-{"baseline": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}, "fresh": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}}
+{"baseline": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}, "fresh": {"en": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}, "ko": {"correct": 25, "wrong": 0, "abstained": 0, "total": 25}}, "natural": {"en": {"correct": 22, "wrong": 0, "abstained": 3, "total": 25}, "ko": {"correct": 12, "wrong": 0, "abstained": 13, "total": 25}}}
 
 PASS: every Seoul floor met, no confident wrong answers

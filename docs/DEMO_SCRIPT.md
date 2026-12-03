@@ -75,14 +75,14 @@ The page switches language, the answer comes back **General waste — volume-rat
 
 ```
 $ make test
-Ran 161 tests in 2.80s
+Ran 182 tests in 2.26s
 OK
 $ make eval-seoul
 baseline  EN 25/25  KO 25/25      (fixed, round 1)
 fresh     EN 25/25  KO 25/25      (unseen, round 2)
 ```
 
-> “Python standard library only, 161 tests, 92% coverage, and the evaluation scripts
+> “Python standard library only, 182 tests, 92% coverage, and the evaluation scripts
 > exit non-zero when a floor is missed, so CI on every push can actually fail. Contamination
 > is the most expensive thing in a household bin — Repath fixes the decision at the
 > moment it's made, keeps the rule and its source visible, and counts what correct

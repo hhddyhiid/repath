@@ -1,0 +1,25 @@
+{"ko": "아들이 차에 두고 내린 음료수병", "en": "the drink bottle my son left in the car", "accept": ["plastic_rigid"], "note": "페트병 → 합성수지 용기류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "간장이 들어 있던 유리병", "en": "the glass bottle the soy sauce came in", "accept": ["glass"], "note": "유리병", "source": "서울시 2025 표준 배출기준"}
+{"ko": "포장지가 감겨 있던 두꺼운 종이관", "en": "a cardboard tube from the wrapping paper", "accept": ["paper"], "note": "종이류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "은행에서 온 봉투", "en": "the envelopes from the bank", "accept": ["paper"], "note": "종이 봉투 → 종이류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "고기가 들어 있던 플라스틱 쟁반", "en": "the plastic tray the meat came in, washed", "accept": ["plastic_rigid"], "note": "합성수지 용기류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "샌드위치를 싼 랩", "en": "the cling film from the sandwich", "accept": ["general"], "note": "랩 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "요거트 통의 은박 뚜껑", "en": "the foil lid from the yoghurt pot", "accept": ["general"], "note": "은박 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "헹군 콩 통조림 캔", "en": "the can of beans, rinsed", "accept": ["metal"], "note": "금속류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "지지직 소리가 나는 낡은 라디오", "en": "the old radio that hisses", "accept": ["e_waste"], "note": "초소형 전자제품", "source": "서울시 2025 표준 배출기준"}
+{"ko": "깜빡거리는 침대 옆 스탠드", "en": "the bedside lamp that flickers", "accept": ["e_waste"], "note": "조명 기구 → 초소형 전자제품", "source": "서울시 2025 표준 배출기준"}
+{"ko": "차키에서 나온 단추형 전지", "en": "the button battery from the car key", "accept": ["hazardous"], "note": "전지류 수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "유효기간이 지난 기침 시럽", "en": "the expired cough syrup", "accept": ["hazardous"], "note": "폐의약품", "source": "서울시 2025 표준 배출기준"}
+{"ko": "먹다 남은 국", "en": "the leftover soup", "accept": ["food"], "note": "음식물류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "곰팡이가 핀 과일", "en": "the fruit that went mouldy", "accept": ["food"], "note": "음식물류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "새것으로 바꾸려고 빼 낸 옷장", "en": "the wardrobe we are replacing", "accept": ["bulky"], "note": "대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "아이들 플라스틱 미끄럼틀", "en": "the children's plastic slide", "accept": ["bulky"], "note": "대형폐기물", "source": "서울시 2025 표준 배출기준"}
+{"ko": "어머니가 직접 지은 커튼", "en": "the curtain my mother sewed", "accept": ["textile"], "note": "의류 수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "지난여름에 산 모자", "en": "the hat I bought last summer", "accept": ["textile"], "note": "의류 수거함", "source": "서울시 2025 표준 배출기준"}
+{"ko": "물이 말라 버린 마커펜", "en": "the dried-out marker pen", "accept": ["general"], "note": "종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "고장 난 장난감 자동차", "en": "the broken toy car", "accept": ["general"], "note": "장난감 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "가게에서 받은 옷걸이", "en": "the coat hanger from the shop", "accept": ["general"], "note": "옷걸이 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "커피포트에 남은 커피 찌꺼기", "en": "the coffee grounds from the cafetiere", "accept": ["food"], "note": "음식물류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "울타리를 다듬고 남은 가지", "en": "the hedge trimmings from the garden", "accept": ["yard"], "note": "정원류", "source": "서울시 2025 표준 배출기준"}
+{"ko": "욕실에서 깨진 거울", "en": "the broken mirror from the bathroom", "accept": ["general"], "note": "거울 → 종량제", "source": "서울시 2025 표준 배출기준"}
+{"ko": "와인병 마개", "en": "the cork from the wine bottle", "accept": ["general"], "note": "코르크 마개 → 종량제", "source": "서울시 2025 표준 배출기준"}

@@ -1,9 +1,9 @@
-"""Seoul bilingual regression on two fixed question sets.
+"""Seoul bilingual regression on three fixed question sets.
 
-    python3 scripts/evaluate_seoul.py            # both sets, exit 1 on regression
+    python3 scripts/evaluate_seoul.py            # all sets, exit 1 on regression
     python3 scripts/evaluate_seoul.py --json     # machine-readable only
 
-The two sets measure different things and are reported apart:
+The sets measure different things and are reported apart:
 
 * `data/seoul_baseline.jsonl` — the 25 items an external reviewer built in round 1.
   The rule set was extended against this set, so it measures *coverage*, not
@@ -12,6 +12,11 @@ The two sets measure different things and are reported apart:
   배출기준 and deliberately absent from `train.jsonl` (verbatim overlap is asserted
   by `tests/test_seoul_fresh.py`). This is the number that says whether a Seoul
   household gets the right answer for a sentence the model has never seen.
+* `data/seoul_natural.jsonl` — 25 items written as a person actually talks about an
+  object they are holding ("the envelopes from the bank", "깜빡거리는 침대 옆 스탠드")
+  rather than as a keyword. Round 3 found English paraphrases mostly returned
+  `check locally`; this set is the regression test for that, and it is deliberately
+  harder than the other two (it is allowed to abstain, never to answer wrong).
 
 Each row carries the stream(s) Seoul accepts, the source, and a note. The scorer
 separates the three outcomes that matter, because "did not answer" and "answered
@@ -39,12 +44,16 @@ from app.store import Store  # noqa: E402
 
 BASELINE = ROOT / "data" / "seoul_baseline.jsonl"
 FRESH = ROOT / "data" / "seoul_fresh.jsonl"
+NATURAL = ROOT / "data" / "seoul_natural.jsonl"
 
 #: The floors CI enforces. The fixed set must stay perfect; the unseen set has a
-#: lower bar (it is allowed to abstain, never to answer confidently wrong).
+#: lower bar (it is allowed to abstain, never to answer confidently wrong). The
+#: paraphrase set is harder again: round 3 measured 44% English abstention on this
+#: kind of wording, so its floor guards the improvement rather than demanding parity.
 FLOORS = {
     "baseline": {"en": 25, "ko": 25},
     "fresh": {"en": 20, "ko": 15},
+    "natural": {"en": 20, "ko": 10},
 }
 #: A wrong answer at or above this confidence is the failure the product exists to
 #: prevent, whatever the accuracy is.
@@ -165,7 +174,11 @@ def failures(report: dict) -> list[str]:
 
 def main(argv: list[str]) -> int:
     service = RepathService(store=Store(":memory:"))
-    reports = [evaluate("baseline", BASELINE, service), evaluate("fresh", FRESH, service)]
+    reports = [
+        evaluate("baseline", BASELINE, service),
+        evaluate("fresh", FRESH, service),
+        evaluate("natural", NATURAL, service),
+    ]
 
     if "--json" in argv:
         print(json.dumps(reports, ensure_ascii=False, indent=2))

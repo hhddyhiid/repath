@@ -62,7 +62,7 @@ class HealthTests(ApiTestCase):
         status, payload = self.get_json("/api/catalog")
         self.assertEqual(status, 200)
         self.assertEqual(len(payload["profiles"]), 3)
-        self.assertEqual(payload["rules_version"], "2026-12-03")
+        self.assertEqual(payload["rules_version"], "2026-12-03.6")
 
     def test_demo_items_endpoint(self):
         status, payload = self.get_json("/api/demo")

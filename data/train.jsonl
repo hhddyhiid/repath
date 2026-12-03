@@ -564,3 +564,77 @@
 {"text": "전등 갓", "label": "residual"}
 {"text": "영수증 뭉치", "label": "composite"}
 {"text": "약통", "label": "residual"}
+{"text": "the shampoo bottle that was in the bathroom", "label": "plastic_rigid"}
+{"text": "the bottle of dish soap under the sink", "label": "plastic_rigid"}
+{"text": "the tub the yoghurt came in", "label": "plastic_rigid"}
+{"text": "the toothpaste tube I squeezed empty", "label": "plastic_rigid"}
+{"text": "the plastic takeaway container the rice came in", "label": "plastic_rigid"}
+{"text": "the water bottle I take to the gym", "label": "plastic_rigid"}
+{"text": "the bottle the fabric softener came in", "label": "plastic_rigid"}
+{"text": "the vitamin bottle from the pharmacy", "label": "plastic_rigid"}
+{"text": "the jar the pasta sauce came in", "label": "glass"}
+{"text": "the wine bottle from dinner last night", "label": "glass"}
+{"text": "the jam jar I scraped clean", "label": "glass"}
+{"text": "the empty beer bottle from the party", "label": "glass"}
+{"text": "the glass jar my mother kept the sugar in", "label": "glass"}
+{"text": "the stack of letters and envelopes from the post", "label": "paper"}
+{"text": "the newspaper I read this morning", "label": "paper"}
+{"text": "the printed handouts from the workshop", "label": "paper"}
+{"text": "the pages of an old notebook I finished", "label": "paper"}
+{"text": "the cardboard box the shoes came in", "label": "cardboard"}
+{"text": "the delivery box I flattened to put out", "label": "cardboard"}
+{"text": "the bag the vegetables came in", "label": "plastic_film"}
+{"text": "the sleeve the new shirt was packed in", "label": "plastic_film"}
+{"text": "the film that wrapped the new sofa", "label": "plastic_film"}
+{"text": "the bread wrapper from breakfast", "label": "plastic_film"}
+{"text": "the tin the tomatoes came in", "label": "metal"}
+{"text": "the empty soda can from lunch", "label": "metal"}
+{"text": "the metal lid from the jam jar", "label": "metal"}
+{"text": "the kettle that stopped working", "label": "e_waste"}
+{"text": "the phone I dropped in the sink", "label": "e_waste"}
+{"text": "the charger that no longer works", "label": "e_waste"}
+{"text": "the electric toothbrush that will not charge", "label": "e_waste"}
+{"text": "the laptop that died last month", "label": "e_waste"}
+{"text": "the batteries that came out of the tv remote", "label": "battery"}
+{"text": "the coin battery from my watch", "label": "battery"}
+{"text": "the medicine that went out of date", "label": "hazardous"}
+{"text": "the paint left over from the bedroom", "label": "hazardous"}
+{"text": "the fluorescent tube from the kitchen light", "label": "hazardous"}
+{"text": "the nail polish that dried out", "label": "hazardous"}
+{"text": "the rice left over from dinner", "label": "food_scraps"}
+{"text": "the apple core after lunch", "label": "food_scraps"}
+{"text": "the vegetables that went soft in the fridge", "label": "food_scraps"}
+{"text": "the sofa we are getting rid of", "label": "bulky"}
+{"text": "the mattress from the spare room", "label": "bulky"}
+{"text": "the wardrobe we took apart", "label": "bulky"}
+{"text": "the jumper I no longer wear but is still good", "label": "textile"}
+{"text": "the sheets from the spare bed", "label": "textile"}
+{"text": "the coat my son grew out of", "label": "textile"}
+{"text": "the coffee cup with the plastic lid", "label": "composite"}
+{"text": "the crisp packet with the foil lining", "label": "composite"}
+{"text": "the straw from my drink", "label": "residual"}
+{"text": "the rubber glove that split", "label": "residual"}
+{"text": "the receipt from the shop", "label": "residual"}
+{"text": "the grass clippings from the garden", "label": "yard_waste"}
+{"text": "the leaves I swept off the path", "label": "yard_waste"}
+{"text": "욕실에 있던 샴푸 병", "label": "plastic_rigid"}
+{"text": "싱크대 아래에 있던 세제 병", "label": "plastic_rigid"}
+{"text": "요거트가 들어 있던 통", "label": "plastic_rigid"}
+{"text": "파스타 소스가 들어 있던 유리병", "label": "glass"}
+{"text": "어젯밤 마신 와인병", "label": "glass"}
+{"text": "우편으로 온 편지 봉투", "label": "paper"}
+{"text": "빵이 들어 있던 비닐봉지", "label": "plastic_film"}
+{"text": "택배를 감싸고 있던 비닐", "label": "plastic_film"}
+{"text": "토마토가 들어 있던 캔", "label": "metal"}
+{"text": "더 이상 작동하지 않는 전기포트", "label": "e_waste"}
+{"text": "충전이 안 되는 전동 칫솔", "label": "e_waste"}
+{"text": "티비 리모컨에서 나온 건전지", "label": "battery"}
+{"text": "유효기간이 지난 약", "label": "hazardous"}
+{"text": "이사 가면서 버리는 소파", "label": "bulky"}
+{"text": "더는 안 입는 스웨터", "label": "textile"}
+{"text": "음료와 함께 받은 빨대", "label": "residual"}
+{"text": "마당에서 베어 낸 풀", "label": "yard_waste"}
+{"text": "가게에서 받은 영수증", "label": "residual"}
+{"text": "the foil wrapper from a chocolate bar", "label": "composite"}
+{"text": "the foil that wrapped my sandwich", "label": "residual"}
+{"text": "the swollen battery from my old phone", "label": "battery"}
